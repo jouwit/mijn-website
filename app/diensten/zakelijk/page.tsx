@@ -188,7 +188,7 @@ export default function ZakelijkDienstPage() {
                 </h3>
                 <p className="mt-3 text-sm leading-7 text-slate-600">
                   Je schakelt Jouw IT flexibel in op basis van een helder
-                  uurtarief (<strong className="text-slate-900">€ 45 per uur</strong>)
+                  uurtarief (<strong className="text-slate-900">€ 80 per uur</strong>)
                   of een duidelijke projectprijs vooraf voor jouw migratie of
                   werkplekinrichting. Zo betaal je alleen voor daadwerkelijke
                   ondersteuning.

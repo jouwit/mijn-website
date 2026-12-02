@@ -2,173 +2,208 @@ import type { Metadata } from "next";
 import Header from "../../components/Header";
 
 export const metadata: Metadata = {
-  title: "Tarieven Computerhulp & Websitebeheer | Jouw IT (Almelo & Twente)",
+  title:
+    "Tarieven Computerhulp, Microsoft 365 & Websitebeheer | Jouw IT (Twente)",
   description:
-    "Heldere en transparante tarieven van Jouw IT in Almelo, Enschede en Twente: computerhulp aan huis (€ 45/uur, no cure no pay) en websitebeheer (€ 400/maand).",
+    "Heldere en transparante tarieven van Jouw IT in Almelo, Enschede en Twente: computerhulp aan huis (€ 45/uur, no cure no pay), zakelijke Microsoft 365 support en websitebeheer (€ 400/maand).",
 };
+
+const pricingPlans = [
+  {
+    badge: "Particulier & Aan Huis",
+    title: "Computerhulp & Laptop Service",
+    description:
+      "Snelle hulp bij je thuis in Almelo & Twente of op afstand voor trage laptops, virussen, wifi en installaties.",
+    price: "€ 45",
+    unit: "/ uur",
+    subtext: "Inclusief btw • Geen voorrijkosten in Almelo",
+    featured: false,
+    features: [
+      "Laptop of PC opschonen & APK (gem. 1 – 1,5 uur)",
+      "Windows 11, wifi, printers & back-ups instellen",
+      "Ook 's avonds (18:00–00:00) en in het weekend",
+      "No cure, no pay garantie op softwareproblemen",
+    ],
+    cta: "Direct hulp aanvragen →",
+  },
+  {
+    badge: "ZZP & Klein MKB",
+    title: "Zakelijke IT & Microsoft 365",
+    description:
+      "Professionele inrichting en beheer van zakelijke e-mail, MFA-beveiliging, Intune en cloudwerkplekken zonder wurgcontract.",
+    price: "€ 45",
+    unit: "/ uur",
+    subtext: "Exclusief btw • Of vaste projectprijs vooraf",
+    featured: false,
+    features: [
+      "Microsoft 365 & zakelijke e-mail op eigen domein",
+      "Modern Security (MFA, Conditional Access, DMARC)",
+      "Werkplekken & laptops gebruiksklaar maken",
+      "Migraties buiten kantoortijden mogelijk",
+    ],
+    cta: "Zakelijke IT bespreken →",
+  },
+  {
+    badge: "Volledig Ontzorgd",
+    title: "Websitebeheer Maandpakket",
+    description:
+      "Doorlopend technisch onderhoud, beveiliging, back-ups en snelle ondersteuning voor jouw zakelijke website.",
+    price: "€ 400",
+    unit: "/ maand",
+    subtext: "Exclusief btw • Maandelijks opzegbaar",
+    featured: true,
+    features: [
+      "Wekelijkse updates, beveiliging & dagelijkse back-ups",
+      "Prioriteit bij storingen & foutmeldingen",
+      "Inclusief DNS-, SSL- en hostingbeheer",
+      "Tot 4 uur/maand aan tekst- & beeldwijzigingen",
+    ],
+    cta: "Beheer aanvragen →",
+  },
+];
 
 export default function TarievenPage() {
   return (
     <main className="min-h-screen bg-white text-slate-900">
       <Header />
 
+      {/* HERO */}
       <section className="bg-slate-950 py-24 text-white">
         <div className="mx-auto max-w-4xl px-6 text-center">
-          <span className="rounded-full bg-blue-500/20 px-4 py-2 text-xs font-semibold text-blue-300">
-            Transparante Prijzen • Almelo, Enschede &amp; Twente
+          <span className="rounded-full border border-blue-400/30 bg-blue-500/10 px-4 py-2 text-xs font-semibold tracking-wider text-blue-200">
+            TRANSPARANTE PRIJZEN • ALMELO, ENSCHEDE &amp; TWENTE
           </span>
           <h1 className="mt-6 text-4xl font-bold tracking-tight md:text-5xl">
             Heldere tarieven, geen verrassingen.
           </h1>
           <p className="mt-6 text-lg leading-8 text-slate-300">
             Eerlijke prijzen van Jouw IT voor computerhulp, laptop opschonen,
-            IT-advies en websitebeheer in Almelo, Enschede en omgeving.
+            zakelijke Microsoft 365-ondersteuning en websitebeheer in Almelo,
+            Enschede en omgeving.
           </p>
         </div>
       </section>
 
+      {/* TARIEVEN KAARTEN */}
       <section className="py-20">
-        <div className="mx-auto max-w-5xl px-6">
-          <div className="grid gap-8 md:grid-cols-2">
-            {/* Kaart 1: Computerhulp */}
-            <div className="flex flex-col justify-between rounded-3xl border border-slate-200 bg-white p-8 shadow-sm">
-              <div>
-                <p className="text-sm font-bold uppercase tracking-wider text-blue-600">
-                  Particulier &amp; Klein Zakelijk
-                </p>
-                <h2 className="mt-2 text-2xl font-bold text-slate-900">
-                  Computerhulp &amp; Service
-                </h2>
-                <p className="mt-4 text-sm leading-6 text-slate-500">
-                  Hulp aan huis of op afstand in Twente voor al je computer- en
-                  laptopproblemen, opschonen, advies en installaties.
-                </p>
-                <div className="mt-6 border-t border-slate-100 pt-6">
-                  <p className="text-3xl font-extrabold text-slate-900">
-                    € 45
-                    <span className="text-sm font-normal text-slate-500">
-                      {" "}
-                      / uur
-                    </span>
-                  </p>
-                  <p className="mt-1 text-xs text-slate-400">
-                    Inclusief btw (voorrijkosten in overleg)
-                  </p>
-                </div>
-                <ul className="mt-6 space-y-3 text-sm text-slate-600">
-                  <li className="flex items-center gap-2">
-                    ✓ Laptop of PC opschonen &amp; APK
-                  </li>
-                  <li className="flex items-center gap-2">
-                    ✓ Trage systemen versnellen &amp; opschonen
-                  </li>
-                  <li className="flex items-center gap-2">
-                    ✓ Wifi, printer, back-up &amp; aankoopadvies
-                  </li>
-                  <li className="flex items-center gap-2">
-                    ✓ No cure, no pay garantie
-                  </li>
-                </ul>
-              </div>
-              <div className="mt-8">
-                <a
-                  href="/#contact"
-                  className="block w-full rounded-xl bg-slate-900 px-6 py-3 text-center font-semibold text-white transition hover:bg-blue-600"
-                >
-                  Direct hulp aanvragen →
-                </a>
-              </div>
-            </div>
+        <div className="mx-auto max-w-7xl px-6">
+          <div className="grid gap-8 lg:grid-cols-3">
+            {pricingPlans.map((plan) => (
+              <div
+                key={plan.title}
+                className={`relative flex flex-col justify-between rounded-3xl p-8 ${
+                  plan.featured
+                    ? "border-2 border-blue-600 bg-blue-50/50 shadow-lg"
+                    : "border border-slate-200 bg-white shadow-sm"
+                }`}
+              >
+                {plan.featured && (
+                  <div className="absolute -top-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-blue-600 px-4 py-1 text-xs font-semibold text-white">
+                    Populair voor ondernemers
+                  </div>
+                )}
 
-            {/* Kaart 2: Websitebeheer (Uitgelicht) */}
-            <div className="relative flex flex-col justify-between rounded-3xl border-2 border-blue-600 bg-blue-50/50 p-8 shadow-lg">
-              <div className="absolute -top-4 left-1/2 -translate-x-1/2 rounded-full bg-blue-600 px-4 py-1 text-xs font-semibold text-white">
-                Populair voor ondernemers
-              </div>
-              <div>
-                <p className="text-sm font-bold uppercase tracking-wider text-blue-600">
-                  Zakelijk &amp; ZZP
-                </p>
-                <h2 className="mt-2 text-2xl font-bold text-slate-900">
-                  Websitebeheer Maandpakket
-                </h2>
-                <p className="mt-4 text-sm leading-6 text-slate-600">
-                  Volledig ontzorgd technisch beheer, onderhoud, beveiliging en
-                  snelle probleemoplossing voor je bestaande website.
-                </p>
-                <div className="mt-6 border-t border-blue-100 pt-6">
-                  <p className="text-3xl font-extrabold text-slate-900">
-                    € 400
-                    <span className="text-sm font-normal text-slate-500">
-                      {" "}
-                      / maand
-                    </span>
+                <div>
+                  <p className="text-sm font-bold uppercase tracking-wider text-blue-600">
+                    {plan.badge}
                   </p>
-                  <p className="mt-1 text-xs text-slate-500">
-                    Exclusief btw, maandelijks opzegbaar
+                  <h2 className="mt-2 text-2xl font-bold text-slate-900">
+                    {plan.title}
+                  </h2>
+                  <p className="mt-4 text-sm leading-6 text-slate-600">
+                    {plan.description}
                   </p>
+
+                  <div
+                    className={`mt-6 border-t pt-6 ${
+                      plan.featured ? "border-blue-100" : "border-slate-100"
+                    }`}
+                  >
+                    <p className="text-3xl font-extrabold text-slate-900">
+                      {plan.price}
+                      <span className="text-sm font-normal text-slate-500">
+                        {" "}
+                        {plan.unit}
+                      </span>
+                    </p>
+                    <p className="mt-1 text-xs text-slate-500">{plan.subtext}</p>
+                  </div>
+
+                  <ul className="mt-6 space-y-3 text-sm text-slate-700">
+                    {plan.features.map((feature) => (
+                      <li key={feature} className="flex items-start gap-2.5">
+                        <span className="font-bold text-blue-600">✓</span>
+                        <span>{feature}</span>
+                      </li>
+                    ))}
+                  </ul>
                 </div>
-                <ul className="mt-6 space-y-3 text-sm text-slate-700">
-                  <li className="flex items-center gap-2">
-                    ✓ Doorlopend onderhoud &amp; beveiligingsupdates
-                  </li>
-                  <li className="flex items-center gap-2">
-                    ✓ Snelle hulp bij storingen &amp; foutmeldingen
-                  </li>
-                  <li className="flex items-center gap-2">
-                    ✓ Back-ups, DNS &amp; hosting-ondersteuning
-                  </li>
-                  <li className="flex items-center gap-2">
-                    ✓ Inclusief tekst- en inhoudswijzigingen
-                  </li>
-                </ul>
+
+                <div className="mt-8">
+                  <a
+                    href="/#contact"
+                    className={`block w-full rounded-xl px-6 py-3.5 text-center font-semibold text-white transition ${
+                      plan.featured
+                        ? "bg-blue-600 hover:bg-blue-700"
+                        : "bg-slate-900 hover:bg-blue-600"
+                    }`}
+                  >
+                    {plan.cta}
+                  </a>
+                </div>
               </div>
-              <div className="mt-8">
-                <a
-                  href="/#contact"
-                  className="block w-full rounded-xl bg-blue-600 px-6 py-3 text-center font-semibold text-white transition hover:bg-blue-700"
-                >
-                  Pakket starten →
-                </a>
-              </div>
-            </div>
+            ))}
           </div>
 
-          {/* EXTRA TOELICHTING */}
-          <div className="mt-12 rounded-3xl border border-slate-200 bg-slate-50 p-8 md:p-10">
+          <p className="mt-8 text-center text-xs text-slate-500">
+            Particuliere computerhulp is inclusief 21% btw; zakelijke tarieven
+            zijn exclusief 21% btw. Buiten Almelo (bijv. Enschede of Hengelo)
+            stemmen we eventuele reiskosten altijd vooraf af.
+          </p>
+
+          {/* EXTRA TOELICHTING / FAQ */}
+          <div className="mt-14 rounded-3xl border border-slate-200 bg-slate-50 p-8 md:p-10">
             <h2 className="text-xl font-bold text-slate-900">
-              Veelgestelde vragen over kosten
+              Veelgestelde vragen over onze tarieven
             </h2>
-            <div className="mt-6 grid gap-6 md:grid-cols-2">
+            <div className="mt-6 grid gap-8 md:grid-cols-3">
               <div>
                 <h3 className="font-semibold text-slate-900">
                   Wat kost het opschonen van een laptop?
                 </h3>
                 <p className="mt-2 text-sm leading-6 text-slate-600">
-                  Een laptop opschonen of PC-APK valt onder ons uurtarief van{" "}
-                  <strong className="text-slate-900">€ 45 per uur</strong> en
-                  kost meestal gemiddeld 1 tot 1,5 uur, afhankelijk van de staat
-                  van het systeem. Lukt het niet om het probleem te verhelpen? Dan
-                  betaal je niets (no cure, no pay).
-                </p>
-              </div>
-              <div>
-                <h3 className="font-semibold text-slate-900">
-                  Hoe werkt zakelijke IT &amp; Microsoft 365?
-                </h3>
-                <p className="mt-2 text-sm leading-6 text-slate-600">
-                  Voor zakelijke ondersteuning, Microsoft 365 werkplekken of
-                  migraties rekenen we óf het uurtarief van{" "}
-                  <strong className="text-slate-900">€ 80 per uur</strong> óf een
-                  vooraf afgesproken projectprijs — zonder logge
-                  jaarcontracten. Bekijk ook{" "}
+                  Een grondige opschoonbeurt of PC-APK valt onder ons uurtarief
+                  van <strong className="text-slate-900">€ 45 per uur</strong>{" "}
+                  en duurt gemiddeld 1 tot 1,5 uur. Lees meer in ons artikel{" "}
                   <a
-                    href="/diensten/zakelijk"
+                    href="/blog/wat-kost-een-laptop-opschonen"
                     className="font-semibold text-blue-700 underline hover:text-blue-800"
                   >
-                    Zakelijke IT &amp; Cloud
+                    Wat kost een laptop opschonen?
                   </a>
-                  .
+                </p>
+              </div>
+
+              <div>
+                <h3 className="font-semibold text-slate-900">
+                  Wat houdt &lsquo;No cure, no pay&rsquo; precies in?
+                </h3>
+                <p className="mt-2 text-sm leading-6 text-slate-600">
+                  Lukt het niet om jouw software- of instellingsprobleem op te
+                  lossen? Dan betaal je geen uurloon voor de poging. Eerlijk en
+                  helder vooraf.
+                </p>
+              </div>
+
+              <div>
+                <h3 className="font-semibold text-slate-900">
+                  Kan ik ook losse hulp krijgen bij mijn website?
+                </h3>
+                <p className="mt-2 text-sm leading-6 text-slate-600">
+                  Zeker. Heb je geen maandpakket nodig, maar alleen een eenmalige
+                  foutmelding, update of DNS-wijziging? Dan helpen we je gewoon
+                  op basis van <strong className="text-slate-900">€ 45 per uur</strong>{" "}
+                  (excl. btw voor zakelijk).
                 </p>
               </div>
             </div>
@@ -176,6 +211,7 @@ export default function TarievenPage() {
         </div>
       </section>
 
+      {/* FOOTER */}
       <footer className="bg-slate-950 py-12 text-white">
         <div className="mx-auto max-w-7xl px-6">
           <div className="flex flex-col justify-between gap-8 border-b border-white/10 pb-10 md:flex-row">
@@ -194,6 +230,9 @@ export default function TarievenPage() {
               </a>
               <a href="/tarieven" className="hover:text-white">
                 Tarieven
+              </a>
+              <a href="/blog" className="hover:text-white">
+                Blog
               </a>
               <a href="/#expertise" className="hover:text-white">
                 Expertise

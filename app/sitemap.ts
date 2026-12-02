@@ -53,5 +53,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.8,
     },
+   {
+      url: `${baseUrl}/blog/microsoft-365-werkplekken-uitbesteden`,
+      lastModified: new Date("2026-12-02"),
+      changeFrequency: "monthly",
+      priority: 0.8,
+    },
   ];
 }

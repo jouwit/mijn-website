@@ -4,7 +4,7 @@ import Header from "@/components/Header";
 export const metadata: Metadata = {
   title: "Wat kost een laptop opschonen? Uitleg & richtprijzen | Jouw IT",
   description:
-    "Benieuwd naar de kosten voor het opschonen van een trage laptop? Lees wat een professionele opschoonbeurt inhoudt, wat het kost (€ 45/uur, no cure no pay) en hoe wij helpen in Almelo, Enschede en Twente.",
+    "Benieuwd naar de kosten voor het opschonen van een trage laptop? Lees wat een professionele opschoonbeurt inhoudt, wat het kost (€ 45/uur, no cure no pay) en hoe wij helpen in Overijssel, Gelderland en Noord-Brabant.",
 };
 
 const articleSchema = {
@@ -128,10 +128,10 @@ export default function LaptopOpschonenKostenPost() {
               Wat gebeurt er tijdens een grondige opschoonbeurt?
             </h2>
             <p>
-              Wanneer wij je laptop opschonen — bij je thuis in Almelo,
-              Enschede of elders in Twente, of via hulp op afstand — lopen we
-              het hele systeem stap voor stap na zonder dat je persoonlijke
-              foto&apos;s of documenten verloren gaan:
+              Wanneer wij je laptop opschonen — in Overijssel, Gelderland en
+              Noord-Brabant, of direct via hulp op afstand — lopen we het hele
+              systeem stap voor stap na zonder dat je persoonlijke foto&apos;s of
+              documenten verloren gaan:
             </p>
             <ul className="list-disc space-y-2 pl-6 text-slate-700">
               <li>
@@ -207,7 +207,7 @@ export default function LaptopOpschonenKostenPost() {
           {/* CTA BLOK */}
           <div className="rounded-3xl bg-blue-700 p-8 text-white shadow-xl shadow-blue-900/15 md:p-10">
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-blue-200">
-              Hulp nodig in Almelo, Enschede of Twente?
+              Hulp nodig in Overijssel, Gelderland of Noord-Brabant?
             </p>
             <h2 className="mt-3 text-2xl font-bold md:text-3xl">
               Laat je trage laptop weer soepel werken.
@@ -243,7 +243,8 @@ export default function LaptopOpschonenKostenPost() {
                 Jouw <span className="text-blue-400">IT</span>
               </p>
               <p className="mt-3 text-sm text-slate-400">
-                Websitebeheer • Computerhulp • Laptop Service • Advies
+                Websitebeheer &amp; Verbetering • M365 &amp; Azure Advies •
+                Computerhulp
               </p>
             </div>
 
@@ -268,7 +269,10 @@ export default function LaptopOpschonenKostenPost() {
 
           <div className="flex flex-col justify-between gap-4 pt-8 text-xs text-slate-500 md:flex-row">
             <p>© 2026 Jouw IT. Alle rechten voorbehouden.</p>
-            <p>Websitebeheer • Computerhulp • Laptop Service • IT-Advies</p>
+            <p>
+              Websitebeheer &amp; Verbetering • M365 &amp; Azure Advies •
+              Computerhulp
+            </p>
           </div>
         </div>
       </footer>

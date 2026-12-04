@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title:
     "Onafhankelijk Microsoft 365 & Azure Advies | Second Opinion | Jouw IT",
   description:
-    "Onafhankelijke doorlichting en advies over Microsoft 365 en Azure voor ondernemers in Almelo, Enschede en Twente. Geen eigen implementatie — wel een helder adviesrapport en gerichte vragen voor jouw uitvoerende IT-partij.",
+    "Onafhankelijke doorlichting en advies over Microsoft 365 en Azure voor ondernemers in Overijssel, Gelderland en Noord-Brabant. Geen eigen implementatie — wel een helder adviesrapport en gerichte vragen voor jouw uitvoerende IT-partij.",
 };
 
 const whatWeInspect = [
@@ -41,7 +41,7 @@ export default function ZakelijkAdviesPage() {
         <div className="pointer-events-none absolute -right-40 -top-40 h-[500px] w-[500px] rounded-full bg-blue-600/20 blur-3xl" />
         <div className="relative mx-auto max-w-4xl px-6 text-center">
           <span className="rounded-full border border-blue-400/30 bg-blue-500/10 px-4 py-2 text-xs font-semibold tracking-wider text-blue-200">
-            ZAKELIJK ADVIES • MICROSOFT 365 &amp; AZURE • TWENTE
+            ZAKELIJK ADVIES • MICROSOFT 365 &amp; AZURE
           </span>
           <h1 className="mt-6 text-4xl font-bold tracking-tight md:text-5xl">
             Onafhankelijk Microsoft 365 &amp; Azure advies — zonder eigen
@@ -81,12 +81,13 @@ export default function ZakelijkAdviesPage() {
               Eerst scherp analyseren en adviseren, daarna laten uitvoeren.
             </h2>
             <p className="mt-4 leading-7 text-slate-700">
-              Bij Microsoft 365 en Azure draait het voor ondernemers in Almelo,
-              Enschede en de rest van Twente om overzicht, veiligheid en
-              kostenbeheersing. Omdat wij zelf geen licenties verkopen en geen
-              implementaties of beheer op M365/Azure uitvoeren, krijg je van ons
-              een onafhankelijk verhaal: wat is nu logisch, wat kan wachten en
-              waar moet een uitvoerende partij concreet op worden afgerekend?
+              Bij Microsoft 365 en Azure draait het voor ondernemers in
+              Overijssel, Gelderland en Noord-Brabant om overzicht, veiligheid
+              en kostenbeheersing. Omdat wij zelf geen licenties verkopen en
+              geen implementaties of beheer op M365/Azure uitvoeren, krijg je van
+              ons een onafhankelijk verhaal: wat is nu logisch, wat kan wachten
+              en waar moet een uitvoerende partij concreet op worden
+              afgerekend?
             </p>
           </div>
 
@@ -181,9 +182,9 @@ export default function ZakelijkAdviesPage() {
               Ga goed voorbereid het gesprek aan met een uitvoerende partij.
             </h2>
             <p className="mt-4 leading-7 text-blue-100">
-              Neem contact op voor een adviesgesprek in Almelo, Enschede en
-              omgeving of op afstand, zodat je precies weet welke stappen en
-              vragen nodig zijn.
+              Neem contact op voor een adviesgesprek in Overijssel, Gelderland
+              en Noord-Brabant of op afstand, zodat je precies weet welke
+              stappen en vragen nodig zijn.
             </p>
             <div className="mt-7 flex flex-wrap gap-4">
               <a
@@ -240,7 +241,7 @@ export default function ZakelijkAdviesPage() {
             <p>© 2026 Jouw IT. Alle rechten voorbehouden.</p>
             <p>
               Websitebeheer &amp; Verbetering • M365 &amp; Azure Advies •
-              Computerhulp Twente
+              Computerhulp
             </p>
           </div>
         </div>

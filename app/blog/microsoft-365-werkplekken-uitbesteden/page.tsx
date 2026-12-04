@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   title:
     "Microsoft 365 werkplekken uitbesteden: zo bereid je het goed voor | Jouw IT",
   description:
-    "Wil je Microsoft 365 of Azure werkplekken uitbesteden in Almelo, Enschede of Twente? Lees welke vragen je vooraf moet stellen en hoe onafhankelijk IT-advies dure miskopen en datalekken voorkomt.",
+    "Wil je Microsoft 365 of Azure werkplekken uitbesteden in Overijssel, Gelderland of Noord-Brabant? Lees welke vragen je vooraf moet stellen en hoe onafhankelijk IT-advies dure miskopen en datalekken voorkomt.",
 };
 
 const articleSchema = {
@@ -14,7 +14,7 @@ const articleSchema = {
   headline:
     "Microsoft 365 werkplekken uitbesteden: zo bereid je het goed voor",
   description:
-    "Onafhankelijk advies voor ondernemers in Twente die Microsoft 365 of Azure willen uitbesteden: waar let je op bij licenties, security en offertes van uitvoerende partijen?",
+    "Onafhankelijk advies voor ondernemers in Overijssel, Gelderland en Noord-Brabant die Microsoft 365 of Azure willen uitbesteden: waar let je op bij licenties, security en offertes van uitvoerende partijen?",
   datePublished: "2026-12-04",
   author: {
     "@type": "Organization",
@@ -105,7 +105,8 @@ export default function Microsoft365WerkplekkenPost() {
               Wanneer je direct bij een ICT-leverancier aanklopt voor
               werkplekbeheer, krijg je vaak een standaard totaalpakket
               aangeboden. In de praktijk zien we bij mkb-bedrijven en zzp&apos;ers
-              in Twente vier terugkerende valkuilen:
+              in Overijssel, Gelderland en Noord-Brabant vier terugkerende
+              valkuilen:
             </p>
             <ul className="list-disc space-y-2 pl-6 text-slate-700">
               <li>
@@ -200,7 +201,7 @@ export default function Microsoft365WerkplekkenPost() {
                 <li className="flex justify-between gap-4">
                   <span>Werkgebied</span>
                   <strong className="text-slate-900">
-                    Almelo, Enschede, Hengelo &amp; heel Twente
+                    Overijssel, Gelderland &amp; Noord-Brabant
                   </strong>
                 </li>
               </ul>
@@ -234,9 +235,9 @@ export default function Microsoft365WerkplekkenPost() {
               toetsen.
             </h2>
             <p className="mt-4 leading-7 text-blue-100">
-              Plan een vrijblijvend kennismakingsgesprek in Almelo, Enschede en
-              omgeving of op afstand, zodat je met een helder verhaal naar een
-              uitvoerende partij stapt.
+              Plan een vrijblijvend kennismakingsgesprek in Overijssel,
+              Gelderland en Noord-Brabant of op afstand, zodat je met een
+              helder verhaal naar een uitvoerende partij stapt.
             </p>
             <div className="mt-7 flex flex-wrap gap-4">
               <a
@@ -293,7 +294,7 @@ export default function Microsoft365WerkplekkenPost() {
             <p>© 2026 Jouw IT. Alle rechten voorbehouden.</p>
             <p>
               Websitebeheer &amp; Verbetering • M365 &amp; Azure Advies •
-              Computerhulp Twente
+              Computerhulp
             </p>
           </div>
         </div>

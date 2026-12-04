@@ -3,9 +3,9 @@ import Header from "@/components/Header";
 
 export const metadata: Metadata = {
   title:
-    "Websitebeheer, Verbetering, SEO & Online Groei | Jouw IT Twente",
+    "Websitebeheer, Verbetering, SEO & Online Groei | Overijssel, Gelderland & Noord-Brabant",
   description:
-    "Geen nieuwe website vanaf nul, maar het beheren, versnellen, beveiligen en verbeteren van jouw bestaande website. Inclusief hosting, onderhoud, SEO/AEO en online zichtbaarheid in Twente.",
+    "Geen nieuwe website vanaf nul, maar het beheren, versnellen, beveiligen en verbeteren van jouw bestaande website. Inclusief hosting, onderhoud, SEO/AEO en online zichtbaarheid in Overijssel, Gelderland en Noord-Brabant.",
 };
 
 const websitePillars = [
@@ -17,12 +17,12 @@ const websitePillars = [
   {
     title: "Verbetering, Snelheid & Conversie",
     description:
-      "We maken bestaande pagina's sneller, duidelijker en prettiger te gebruiken op mobiel en desktop, vullen gerichte verbeteringen door en zorgen dat bezoekers makkelijker contact opnemen.",
+      "We maken bestaande pagina's sneller, duidelijker en prettiger te gebruiken op mobiel en desktop, voeren gerichte verbeteringen door en zorgen dat bezoekers makkelijker contact opnemen.",
   },
   {
-    title: "SEO, Lokale Vindbaarheid & AEO",
+    title: "SEO, Regionale Vindbaarheid & AEO",
     description:
-      "We verbeteren de vindbaarheid van je bestaande site in Google — lokaal in Almelo, Enschede en Twente — én in AI-antwoorden met sterke structuur, metadata en inhoud.",
+      "We verbeteren de vindbaarheid van je bestaande site in Google — in Overijssel, Gelderland en Noord-Brabant — én in AI-antwoorden met sterke structuur, metadata en inhoud.",
   },
   {
     title: "Online Campagnes & Meetbaarheid (Ads / Analytics)",
@@ -51,7 +51,7 @@ export default function WebsitesBeheerPage() {
             Wij bouwen geen nieuwe websites vanaf nul, maar nemen het beheer,
             onderhoud en de doorontwikkeling van jouw huidige website uit
             handen. Sneller, veiliger, beter vindbaar en afgestemd op jouw
-            online doelen in Twente.
+            online doelen in Overijssel, Gelderland en Noord-Brabant.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <a
@@ -114,8 +114,8 @@ export default function WebsitesBeheerPage() {
             </h2>
             <p className="mt-4 leading-7 text-blue-100">
               Laat ons meekijken naar onderhoud, snelheid, SEO of online
-              campagnes rondom je huidige website in Almelo, Enschede en
-              omgeving.
+              campagnes rondom je huidige website in Overijssel, Gelderland en
+              Noord-Brabant.
             </p>
             <div className="mt-7 flex flex-wrap gap-4">
               <a
@@ -172,7 +172,7 @@ export default function WebsitesBeheerPage() {
             <p>© 2026 Jouw IT. Alle rechten voorbehouden.</p>
             <p>
               Websitebeheer &amp; Verbetering • M365 &amp; Azure Advies •
-              Computerhulp Twente
+              Computerhulp
             </p>
           </div>
         </div>

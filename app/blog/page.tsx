@@ -2,9 +2,10 @@ import type { Metadata } from "next";
 import Header from "../../components/Header";
 
 export const metadata: Metadata = {
-  title: "Blog & IT-Tips | Computerhulp, Laptop & Microsoft 365 | Jouw IT",
+  title:
+    "Blog & IT-Tips | Computerhulp, Websites & Microsoft 365 | Jouw IT",
   description:
-    "Praktische IT-tips, uitleg over laptop opschonen, websitebeheer en Microsoft 365 voor particulieren en ondernemers in Almelo, Enschede en Twente.",
+    "Praktische IT-tips, uitleg over laptop opschonen, websitebeheer en onafhankelijk Microsoft 365 & Azure advies voor particulieren en ondernemers in Overijssel, Gelderland en Noord-Brabant.",
 };
 
 const posts = [
@@ -15,16 +16,16 @@ const posts = [
     readTime: "4 min leestijd",
     title: "Wat kost een laptop opschonen? Uitleg, richtprijzen & tips",
     excerpt:
-      "Wordt je laptop steeds trager? Lees wat een grondige opschoonbeurt inhoudt, waar de kosten uit bestaan (€ 45/uur, no cure no pay) en hoe we helpen in Twente.",
+      "Wordt je laptop steeds trager? Lees wat een grondige opschoonbeurt inhoudt, waar de kosten uit bestaan (€ 45/uur, no cure no pay) en hoe we helpen in Overijssel, Gelderland en Noord-Brabant.",
   },
- {
+  {
     slug: "microsoft-365-werkplekken-uitbesteden",
     category: "Zakelijk Advies • M365 & Azure",
     date: "4 december 2026",
     readTime: "5 min leestijd",
     title: "Microsoft 365 werkplekken uitbesteden: zo bereid je het goed voor",
     excerpt:
-      "Overweeg je Microsoft 365 of Azure uit te besteden? Lees waar ondernemers in Twente vaak te veel betalen en hoe onafhankelijk advies vooraf rust en grip geeft.",
+      "Overweeg je Microsoft 365 of Azure uit te besteden? Lees waar ondernemers in Overijssel, Gelderland en Noord-Brabant vaak te veel betalen en hoe onafhankelijk advies vooraf rust en grip geeft.",
   },
 ];
 
@@ -38,15 +39,16 @@ export default function BlogOverviewPage() {
         <div className="pointer-events-none absolute -right-40 -top-40 h-[500px] w-[500px] rounded-full bg-blue-600/20 blur-3xl" />
         <div className="relative mx-auto max-w-4xl px-6 text-center">
           <span className="rounded-full border border-blue-400/30 bg-blue-500/10 px-4 py-2 text-xs font-semibold tracking-wider text-blue-200">
-            KENNISBANK &amp; BLOG • JOUW IT TWENTE
+            KENNISBANK &amp; BLOG • JOUW IT
           </span>
           <h1 className="mt-6 text-4xl font-bold tracking-tight md:text-5xl">
             Praktische IT-tips &amp; uitleg zonder vakjargon.
           </h1>
           <p className="mt-6 text-lg leading-8 text-slate-300">
-            Handige artikelen over het sneller maken van je laptop, veilige
-            werkplekken met Microsoft 365 en zorgeloos websitebeheer in Almelo,
-            Enschede en omgeving.
+            Handige artikelen over het sneller maken van je laptop,
+            onafhankelijk Microsoft 365 &amp; Azure advies en het beheren en
+            verbeteren van bestaande websites in Overijssel, Gelderland en
+            Noord-Brabant.
           </p>
         </div>
       </section>
@@ -99,7 +101,8 @@ export default function BlogOverviewPage() {
                 Jouw <span className="text-blue-400">IT</span>
               </p>
               <p className="mt-3 text-sm text-slate-400">
-                Websitebeheer • Computerhulp • Laptop Service • Advies
+                Websitebeheer &amp; Verbetering • M365 &amp; Azure Advies •
+                Computerhulp
               </p>
             </div>
 
@@ -124,7 +127,10 @@ export default function BlogOverviewPage() {
 
           <div className="flex flex-col justify-between gap-4 pt-8 text-xs text-slate-500 md:flex-row">
             <p>© 2026 Jouw IT. Alle rechten voorbehouden.</p>
-            <p>Websitebeheer • Computerhulp • Laptop Service • IT-Advies</p>
+            <p>
+              Websitebeheer &amp; Verbetering • M365 &amp; Azure Advies •
+              Computerhulp
+            </p>
           </div>
         </div>
       </footer>

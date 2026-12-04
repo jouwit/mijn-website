@@ -3,20 +3,20 @@ import Header from "@/components/Header";
 
 export const metadata: Metadata = {
   title:
-    "Tarieven Websitebeheer, M365/Azure Advies & Computerhulp | Jouw IT Twente",
+    "Tarieven Websitebeheer, M365/Azure Advies & Computerhulp | Overijssel, Gelderland & Noord-Brabant",
   description:
-    "Transparante tarieven van Jouw IT in Almelo, Enschede en Twente: websitebeheer & verbetering (€ 400/maand of € 45/uur), onafhankelijk Microsoft 365 & Azure advies (€ 45/uur) en computerhulp aan huis (€ 45/uur, no cure no pay).",
+    "Transparante tarieven van Jouw IT in Overijssel, Gelderland en Noord-Brabant: websitebeheer & verbetering (€ 400/maand of € 45/uur), onafhankelijk Microsoft 365 & Azure advies (€ 45/uur) en computerhulp (€ 45/uur, no cure no pay).",
 };
 
 const pricingPlans = [
   {
-    badge: "Particulier & Aan Huis",
+    badge: "Particulier & Hulp",
     title: "Computerhulp & Laptop Service",
     description:
-      "Snelle hulp bij je thuis in Almelo & Twente of op afstand voor trage laptops, virussen, wifi en installaties.",
+      "Snelle hulp in Overijssel, Gelderland en Noord-Brabant of op afstand voor trage laptops, virussen, wifi en installaties.",
     price: "€ 45",
     unit: "/ uur",
-    subtext: "Inclusief btw • Geen voorrijkosten in Almelo",
+    subtext: "Inclusief btw • Reiskosten in overleg",
     featured: false,
     features: [
       "Laptop of PC opschonen & APK (gem. 1 – 1,5 uur)",
@@ -71,7 +71,7 @@ export default function TarievenPage() {
       <section className="bg-slate-950 py-24 text-white">
         <div className="mx-auto max-w-4xl px-6 text-center">
           <span className="rounded-full border border-blue-400/30 bg-blue-500/10 px-4 py-2 text-xs font-semibold tracking-wider text-blue-200">
-            TRANSPARANTE PRIJZEN • ALMELO, ENSCHEDE &amp; TWENTE
+            TRANSPARANTE PRIJZEN • OVERIJSSEL, GELDERLAND &amp; NOORD-BRABANT
           </span>
           <h1 className="mt-6 text-4xl font-bold tracking-tight md:text-5xl">
             Heldere tarieven, geen verrassingen.
@@ -79,7 +79,7 @@ export default function TarievenPage() {
           <p className="mt-6 text-lg leading-8 text-slate-300">
             Eerlijke prijzen van Jouw IT voor het beheren en verbeteren van
             bestaande websites, onafhankelijk Microsoft 365 &amp; Azure advies
-            en computerhulp in Almelo, Enschede en omgeving.
+            en computerhulp in Overijssel, Gelderland en Noord-Brabant.
           </p>
         </div>
       </section>
@@ -157,8 +157,9 @@ export default function TarievenPage() {
 
           <p className="mt-8 text-center text-xs text-slate-500">
             Particuliere computerhulp is inclusief 21% btw; zakelijke tarieven
-            zijn exclusief 21% btw. Buiten Almelo (bijv. Enschede of Hengelo)
-            stemmen we eventuele reiskosten altijd vooraf af.
+            zijn exclusief 21% btw. Eventuele reiskosten in Overijssel,
+            Gelderland of Noord-Brabant stemmen we altijd vooraf helder met je
+            af.
           </p>
 
           {/* EXTRA TOELICHTING / FAQ */}
@@ -254,7 +255,7 @@ export default function TarievenPage() {
             <p>© 2026 Jouw IT. Alle rechten voorbehouden.</p>
             <p>
               Websitebeheer &amp; Verbetering • M365 &amp; Azure Advies •
-              Computerhulp Twente
+              Computerhulp
             </p>
           </div>
         </div>

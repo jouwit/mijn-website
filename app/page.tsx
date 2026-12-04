@@ -4,9 +4,9 @@ import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
   title:
-    "Jouw IT | Websitebeheer & Verbetering, M365/Azure Advies & Computerhulp Twente",
+    "Jouw IT | Websitebeheer & Verbetering, M365/Azure Advies & Computerhulp | Overijssel, Gelderland & Noord-Brabant",
   description:
-    "Jouw IT in Almelo, Enschede en Twente: wij beheren en verbeteren bestaande websites (onderhoud, snelheid, SEO & campagnes), geven onafhankelijk Microsoft 365 & Azure advies en bieden computerhulp aan huis (€ 45/uur).",
+    "Jouw IT in Overijssel, Gelderland en Noord-Brabant: wij beheren en verbeteren bestaande websites (onderhoud, snelheid, SEO & campagnes), geven onafhankelijk Microsoft 365 & Azure advies en bieden computerhulp (€ 45/uur).",
 };
 
 const services = [
@@ -37,10 +37,10 @@ const services = [
     cta: "Lees meer over M365/Azure advies →",
   },
   {
-    badge: "Particulier & Aan Huis",
+    badge: "Particulier & Hulp",
     title: "Computerhulp & Laptop Service",
     description:
-      "Persoonlijke hulp bij jou thuis in Almelo, Enschede en Twente of op afstand. Van trage laptops opschonen tot wifi, printers en back-ups — ook 's avonds en in het weekend.",
+      "Persoonlijke hulp in Overijssel, Gelderland en Noord-Brabant of op afstand. Van trage laptops opschonen tot wifi, printers en back-ups — ook 's avonds en in het weekend.",
     highlights: [
       "Laptop & PC grondig opschonen en versnellen",
       "Helder uurtarief van € 45/uur (incl. btw)",
@@ -64,7 +64,7 @@ export default function HomePage() {
         <div className="relative mx-auto max-w-6xl px-6">
           <div className="max-w-3xl">
             <span className="inline-block rounded-full border border-blue-400/30 bg-blue-500/10 px-4 py-2 text-xs font-semibold tracking-wider text-blue-200">
-              ALMELO • ENSCHEDE • TWENTE
+              OVERIJSSEL • GELDERLAND • NOORD-BRABANT
             </span>
 
             <h1 className="mt-6 text-4xl font-extrabold leading-tight tracking-tight md:text-6xl">
@@ -112,7 +112,7 @@ export default function HomePage() {
             <p className="mt-4 leading-7 text-slate-600">
               Of je nu jouw bestaande website beter wilt laten presteren, een
               onafhankelijke blik zoekt op Microsoft 365 &amp; Azure, of directe
-              computerhulp aan huis nodig hebt in Twente.
+              computerhulp zoekt in Overijssel, Gelderland en Noord-Brabant.
             </p>
           </div>
 
@@ -158,7 +158,10 @@ export default function HomePage() {
       </section>
 
       {/* EXPERTISE / WERKWIJZE */}
-      <section id="expertise" className="border-y border-slate-200 bg-slate-50 py-24">
+      <section
+        id="expertise"
+        className="border-y border-slate-200 bg-slate-50 py-24"
+      >
         <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-3xl">
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-blue-600">
@@ -196,11 +199,11 @@ export default function HomePage() {
 
             <div className="rounded-3xl border border-slate-200 bg-white p-8">
               <h3 className="text-xl font-bold text-slate-900">
-                Flexibel &amp; lokaal in Twente
+                Flexibel &amp; regionaal bereikbaar
               </h3>
               <p className="mt-3 text-sm leading-7 text-slate-600">
-                Actief in Almelo, Enschede en omgeving — ook in de avonduren
-                (18:00–00:00) en in het weekend. Korte lijnen, heldere
+                Actief in Overijssel, Gelderland en Noord-Brabant — ook in de
+                avonduren (18:00–00:00) en in het weekend. Korte lijnen, heldere
                 afspraken en geen vakjargon.
               </p>
             </div>
@@ -216,15 +219,15 @@ export default function HomePage() {
               Over Jouw IT
             </p>
             <h2 className="mt-3 text-3xl font-bold text-slate-900">
-              Praktische IT-ondersteuning met nuchtere Twentse aanpak.
+              Praktische IT-ondersteuning met nuchtere, no-nonsense aanpak.
             </h2>
             <p className="mt-5 leading-8 text-slate-600">
-              Vanuit Almelo ondersteunt Jouw IT zowel particulieren als
-              ondernemers in heel Twente. Door bewust te kiezen voor wat wij het
-              beste doen — bestaande websites beheren en laten groeien,
-              scherpe onafhankelijke analyses maken voor Microsoft 365 &amp;
-              Azure, en snelle computerhulp bieden — weet je altijd precies waar
-              je aan toe bent.
+              Jouw IT ondersteunt zowel particulieren als ondernemers in
+              Overijssel, Gelderland en Noord-Brabant (en op afstand). Door
+              bewust te kiezen voor wat wij het beste doen — bestaande
+              websites beheren en laten groeien, scherpe onafhankelijke
+              analyses maken voor Microsoft 365 &amp; Azure, en snelle
+              computerhulp bieden — weet je altijd precies waar je aan toe bent.
             </p>
             <div className="mt-7 flex flex-wrap gap-4">
               <a
@@ -238,7 +241,7 @@ export default function HomePage() {
         </div>
       </section>
 
-     {/* CONTACT */}
+      {/* CONTACT */}
       <section id="contact" className="bg-slate-950 py-24 text-white">
         <div className="mx-auto max-w-4xl px-6 text-center">
           <p className="text-xs font-bold uppercase tracking-[0.2em] text-blue-400">
@@ -249,8 +252,8 @@ export default function HomePage() {
           </h2>
           <p className="mt-4 text-lg leading-8 text-slate-300">
             Vul het formulier in met jouw vraag. Wij denken vrijblijvend met je
-            mee in Almelo, Enschede en Twente — ook in de avonduren en in het
-            weekend.
+            mee in Overijssel, Gelderland en Noord-Brabant — ook in de
+            avonduren en in het weekend.
           </p>
 
           <div className="mt-10 rounded-3xl border border-white/10 bg-white/5 p-6 sm:p-8">
@@ -262,7 +265,7 @@ export default function HomePage() {
                   Werkgebied
                 </p>
                 <p className="mt-1 text-sm font-semibold text-white">
-                  Almelo, Enschede, Hengelo &amp; heel Twente (en op afstand)
+                  Overijssel, Gelderland &amp; Noord-Brabant (en op afstand)
                 </p>
               </div>
               <div>
@@ -318,7 +321,7 @@ export default function HomePage() {
             <p>© 2026 Jouw IT. Alle rechten voorbehouden.</p>
             <p>
               Websitebeheer &amp; Verbetering • M365 &amp; Azure Advies •
-              Computerhulp Twente
+              Computerhulp
             </p>
           </div>
         </div>

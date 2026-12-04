@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
+import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
   title:
@@ -237,7 +238,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* CONTACT */}
+     {/* CONTACT */}
       <section id="contact" className="bg-slate-950 py-24 text-white">
         <div className="mx-auto max-w-4xl px-6 text-center">
           <p className="text-xs font-bold uppercase tracking-[0.2em] text-blue-400">
@@ -247,17 +248,20 @@ export default function HomePage() {
             Sparren over jouw website, M365/Azure of computerhulp?
           </h2>
           <p className="mt-4 text-lg leading-8 text-slate-300">
-            Stuur gerust een bericht met jouw vraag. Wij denken vrijblijvend
-            met je mee en reageren snel — ook buiten standaard kantoortijden.
+            Vul het formulier in met jouw vraag. Wij denken vrijblijvend met je
+            mee in Almelo, Enschede en Twente — ook in de avonduren en in het
+            weekend.
           </p>
 
-          <div className="mt-10 rounded-3xl border border-white/10 bg-white/5 p-8 text-left">
-            <div className="grid gap-6 sm:grid-cols-2">
+          <div className="mt-10 rounded-3xl border border-white/10 bg-white/5 p-6 sm:p-8">
+            <ContactForm />
+
+            <div className="mt-8 grid gap-4 border-t border-white/10 pt-6 text-left sm:grid-cols-2">
               <div>
                 <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">
                   Werkgebied
                 </p>
-                <p className="mt-1 text-base font-semibold text-white">
+                <p className="mt-1 text-sm font-semibold text-white">
                   Almelo, Enschede, Hengelo &amp; heel Twente (en op afstand)
                 </p>
               </div>
@@ -265,25 +269,10 @@ export default function HomePage() {
                 <p className="text-xs font-semibold uppercase tracking-wider text-slate-400">
                   Bereikbaarheid
                 </p>
-                <p className="mt-1 text-base font-semibold text-white">
+                <p className="mt-1 text-sm font-semibold text-white">
                   Ma–vr 18:00–00:00 &amp; za–zo 08:00–18:00
                 </p>
               </div>
-            </div>
-
-            <div className="mt-8 flex flex-wrap gap-4">
-              <a
-                href="mailto:info@jouwit.nl"
-                className="rounded-xl bg-blue-600 px-6 py-3.5 font-semibold text-white transition hover:bg-blue-500"
-              >
-                Mail naar info@jouwit.nl →
-              </a>
-              <a
-                href="/tarieven"
-                className="rounded-xl border border-white/25 px-6 py-3.5 font-semibold text-white transition hover:bg-white/10"
-              >
-                Bekijk alle tarieven
-              </a>
             </div>
           </div>
         </div>

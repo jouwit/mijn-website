@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   description:
     "Jouw IT in Overijssel, Gelderland en Noord-Brabant: beheer en verbetering van bestaande websites, onafhankelijk Microsoft 365 & Azure advies en computerhulp (€ 45/uur, no cure no pay). Ook 's avonds en in het weekend.",
   alternates: {
-    canonical: "https://jouwit.nl",
+    canonical: "./",
   },
   openGraph: {
     title:

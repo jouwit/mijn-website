@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
+import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
   title:

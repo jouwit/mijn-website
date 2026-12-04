@@ -8,5 +8,6 @@ export default function robots(): MetadataRoute.Robots {
       disallow: "/api/",
     },
     sitemap: "https://jouwit.nl/sitemap.xml",
+    host: "https://jouwit.nl",
   };
 }

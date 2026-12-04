@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
+import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
   title: "Wat kost een laptop opschonen? Uitleg & richtprijzen | Jouw IT",
@@ -38,7 +39,17 @@ export default function LaptopOpschonenKostenPost() {
           __html: JSON.stringify(articleSchema),
         }}
       />
-
+      
+      <BreadcrumbSchema
+        items={[
+          { name: "Home", url: "https://jouwit.nl" },
+          { name: "Blog", url: "https://jouwit.nl/blog" },
+          {
+            name: "Wat kost een laptop opschonen?",
+            url: "https://jouwit.nl/blog/wat-kost-een-laptop-opschonen",
+          },
+        ]}
+      />
       <Header />
 
       {/* ARTIKEL HEADER */}

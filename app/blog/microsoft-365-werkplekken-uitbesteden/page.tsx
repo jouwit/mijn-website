@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
+import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
   title:
@@ -40,7 +41,17 @@ export default function Microsoft365WerkplekkenPost() {
           __html: JSON.stringify(articleSchema),
         }}
       />
-
+<BreadcrumbSchema
+        items={[
+          { name: "Home", url: "https://jouwit.nl" },
+          { name: "Blog", url: "https://jouwit.nl/blog" },
+          {
+            name: "Microsoft 365 werkplekken uitbesteden",
+            url: "https://jouwit.nl/blog/microsoft-365-werkplekken-uitbesteden",
+          },
+        ]}
+      />
+      
       <Header />
 
       {/* ARTIKEL HEADER */}

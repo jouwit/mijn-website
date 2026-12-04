@@ -59,5 +59,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.8,
     },
+    {
+      url: `${baseUrl}/regio/overijssel`,
+      lastModified: new Date("2026-12-04"),
+      changeFrequency: "monthly",
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/regio/gelderland`,
+      lastModified: new Date("2026-12-04"),
+      changeFrequency: "monthly",
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/regio/noord-brabant`,
+      lastModified: new Date("2026-12-04"),
+      changeFrequency: "monthly",
+      priority: 0.85,
+    },
   ];
 }

@@ -11,6 +11,15 @@ export const metadata: Metadata = {
 
 const posts = [
   {
+    slug: "bestaande-website-verbeteren-of-nieuwbouw",
+    category: "Websitebeheer & SEO",
+    date: "4 december 2026",
+    readTime: "4 min leestijd",
+    title: "Bestaande website verbeteren of nieuwbouw? Zo maak je de juiste keuze",
+    excerpt:
+      "Twijfel je tussen je bestaande website verbeteren of een compleet nieuwe website laten bouwen? Lees wanneer optimalisatie, snelheid en SEO slimmer en goedkoper zijn dan nieuwbouw.",
+  },
+  {
     slug: "wat-kost-een-laptop-opschonen",
     category: "Computerhulp & Laptop Service",
     date: "2 december 2026",
@@ -93,7 +102,7 @@ export default function BlogOverviewPage() {
         </div>
       </section>
 
- <Footer />
+      <Footer />
     </main>
   );
 }

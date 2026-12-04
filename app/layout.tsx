@@ -124,11 +124,17 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           src="https://www.googletagmanager.com/gtm.js?id=GTM-WB5Z5CK3"
           strategy="afterInteractive"
         />
+        {/* GA4 */}
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-M2JE9C8MV2"
+          strategy="afterInteractive"
+        />
         <Script id="google-analytics" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
+            gtag('config', 'G-M2JE9C8MV2');
           `}
         </Script>
 

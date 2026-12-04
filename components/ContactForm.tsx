@@ -2,6 +2,13 @@
 
 import { useState, type FormEvent } from "react";
 
+declare global {
+  interface Window {
+    dataLayer?: Record<string, unknown>[];
+    gtag?: (...args: unknown[]) => void;
+  }
+}
+
 export default function ContactForm() {
   const [naam, setNaam] = useState("");
   const [email, setEmail] = useState("");
@@ -47,6 +54,25 @@ export default function ContactForm() {
 
       if (!response.ok) {
         throw new Error(data?.error || "Verzenden is niet gelukt.");
+      }
+
+      // GTM / GA4 conversie-event versturen (zonder persoonsgegevens)
+      if (typeof window !== "undefined") {
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({
+          event: "contact_form_submit",
+          form_name: "contactformulier",
+          form_topic: cleanOnderwerp,
+          page_path: window.location.pathname,
+        });
+
+        if (typeof window.gtag === "function") {
+          window.gtag("event", "generate_lead", {
+            event_category: "contact",
+            event_label: cleanOnderwerp,
+            page_path: window.location.pathname,
+          });
+        }
       }
 
       setStatus("sent");

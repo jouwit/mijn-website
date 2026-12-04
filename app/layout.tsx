@@ -16,15 +16,20 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://jouwit.nl"),
   title: {
-    default: "Jouw IT | Websitebeheer, Computerhulp & IT-Advies in Twente",
+    default:
+      "Jouw IT | Websitebeheer & Verbetering, M365/Azure Advies & Computerhulp",
     template: "%s | Jouw IT",
   },
   description:
-    "Persoonlijke computerhulp aan huis, websitebeheer en zakelijk IT-advies (Microsoft 365) in Almelo, Enschede en Twente. Ook 's avonds en in het weekend.",
+    "Jouw IT in Overijssel, Gelderland en Noord-Brabant: beheer en verbetering van bestaande websites, onafhankelijk Microsoft 365 & Azure advies en computerhulp (€ 45/uur, no cure no pay). Ook 's avonds en in het weekend.",
+  alternates: {
+    canonical: "https://jouwit.nl",
+  },
   openGraph: {
-    title: "Jouw IT | Websitebeheer, Computerhulp & IT-Advies in Twente",
+    title:
+      "Jouw IT | Websitebeheer & Verbetering, M365/Azure Advies & Computerhulp",
     description:
-      "Persoonlijke computerhulp aan huis (€ 45/uur, no cure no pay), websitebeheer en zakelijke Microsoft 365-ondersteuning in Twente.",
+      "Bestaande websites beheren en verbeteren (onderhoud, snelheid, SEO), onafhankelijk Microsoft 365 & Azure advies en computerhulp (€ 45/uur) in Overijssel, Gelderland en Noord-Brabant.",
     url: "https://jouwit.nl",
     siteName: "Jouw IT",
     locale: "nl_NL",
@@ -39,14 +44,14 @@ const localBusinessSchema = {
   name: "Jouw IT",
   url: "https://jouwit.nl",
   logo: "https://jouwit.nl/logo-jouw-it.png",
+  email: "info@jouwit.nl",
   description:
-    "Lokale IT-dienstverlener voor computerhulp aan huis, laptop service, technisch websitebeheer, onafhankelijk IT-advies en Microsoft 365 ondersteuning in Almelo, Enschede en Twente.",
+    "IT-dienstverlener in Overijssel, Gelderland en Noord-Brabant voor het beheren en verbeteren van bestaande websites (onderhoud, snelheid, SEO & campagnes), onafhankelijk Microsoft 365 & Azure advies en computerhulp (€ 45/uur, no cure no pay).",
   priceRange: "€€",
   areaServed: [
-    { "@type": "City", name: "Almelo" },
-    { "@type": "City", name: "Enschede" },
-    { "@type": "City", name: "Hengelo" },
-    { "@type": "AdministrativeArea", name: "Twente" },
+    { "@type": "AdministrativeArea", name: "Overijssel" },
+    { "@type": "AdministrativeArea", name: "Gelderland" },
+    { "@type": "AdministrativeArea", name: "Noord-Brabant" },
   ],
   openingHoursSpecification: [
     {
@@ -63,12 +68,48 @@ const localBusinessSchema = {
     },
   ],
   knowsAbout: [
-    "Computerhulp aan huis",
-    "Laptop opschonen",
-    "Websitebeheer en onderhoud",
-    "Microsoft 365 beheer",
-    "IT-advies",
+    "Websitebeheer en website-optimalisatie",
+    "Technische SEO en vindbaarheid",
+    "Onafhankelijk Microsoft 365 advies",
+    "Onafhankelijk Azure advies",
+    "Computerhulp en laptop opschonen",
   ],
+  hasOfferCatalog: {
+    "@type": "OfferCatalog",
+    name: "Diensten van Jouw IT",
+    itemListElement: [
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "Websitebeheer, Verbetering & Vindbaarheid",
+          url: "https://jouwit.nl/diensten/websites",
+          description:
+            "Technisch onderhoud, snelheidsoptimalisatie, SEO en ondersteuning voor bestaande websites (geen nieuwbouw).",
+        },
+      },
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "Onafhankelijk Microsoft 365 & Azure Advies",
+          url: "https://jouwit.nl/diensten/zakelijk",
+          description:
+            "Onafhankelijke analyse, gerichte vragenlijst en adviesrapport voor M365 en Azure zonder eigen implementatie.",
+        },
+      },
+      {
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: "Computerhulp & Laptop Service",
+          url: "https://jouwit.nl/diensten/computerhulp",
+          description:
+            "Laptop en pc opschonen, versnellen en hulp bij software, wifi en printers (€ 45/uur, no cure no pay).",
+        },
+      },
+    ],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

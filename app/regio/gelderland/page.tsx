@@ -176,6 +176,8 @@ export default function GelderlandPage() {
           </div>
         </div>
       </section>
+
+      <Footer />
     </main>
   );
 }

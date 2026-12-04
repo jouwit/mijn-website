@@ -175,6 +175,8 @@ export default function OverijsselPage() {
             </div>
           </div>
         </div>
+
+        <Footer />
       </section>
     </main>
   );

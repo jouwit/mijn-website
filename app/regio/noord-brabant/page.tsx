@@ -179,6 +179,8 @@ export default function NoordBrabantPage() {
           </div>
         </div>
       </section>
+
+      <Footer />
     </main>
   );
 }

@@ -3,15 +3,31 @@
 import { useState, type FormEvent } from "react";
 
 export default function ContactForm() {
-  const [name, setName] = useState("");
+  const [naam, setNaam] = useState("");
   const [email, setEmail] = useState("");
-  const [topic, setTopic] = useState("Bestaande website (beheer / verbetering / SEO)");
-  const [message, setMessage] = useState("");
-  const [status, setStatus] = useState<"idle" | "submitting" | "sent" | "error">("idle");
+  const [onderwerp, setOnderwerp] = useState(
+    "Bestaande website (beheer / verbetering / SEO)"
+  );
+  const [bericht, setBericht] = useState("");
+  const [status, setStatus] = useState<
+    "idle" | "submitting" | "sent" | "error"
+  >("idle");
   const [errorMessage, setErrorMessage] = useState("");
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
+
+    const cleanNaam = naam.trim();
+    const cleanEmail = email.trim();
+    const cleanOnderwerp = onderwerp.trim();
+    const cleanBericht = bericht.trim();
+
+    if (!cleanNaam || !cleanEmail || !cleanOnderwerp || !cleanBericht) {
+      setStatus("error");
+      setErrorMessage("Vul alle verplichte velden in.");
+      return;
+    }
+
     setStatus("submitting");
     setErrorMessage("");
 
@@ -19,19 +35,25 @@ export default function ContactForm() {
       const response = await fetch("/api/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name, email, topic, message }),
+        body: JSON.stringify({
+          naam: cleanNaam,
+          email: cleanEmail,
+          onderwerp: cleanOnderwerp,
+          bericht: cleanBericht,
+        }),
       });
 
+      const data = await response.json().catch(() => ({}));
+
       if (!response.ok) {
-        const data = await response.json().catch(() => null);
         throw new Error(data?.error || "Verzenden is niet gelukt.");
       }
 
       setStatus("sent");
-      setName("");
+      setNaam("");
       setEmail("");
-      setTopic("Bestaande website (beheer / verbetering / SEO)");
-      setMessage("");
+      setOnderwerp("Bestaande website (beheer / verbetering / SEO)");
+      setBericht("");
     } catch (err) {
       setStatus("error");
       setErrorMessage(
@@ -43,22 +65,22 @@ export default function ContactForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-5 text-left">
+    <form onSubmit={handleSubmit} noValidate className="space-y-5 text-left">
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
           <label
-            htmlFor="contact-name"
+            htmlFor="contact-naam"
             className="block text-xs font-semibold uppercase tracking-wider text-slate-300"
           >
             Naam *
           </label>
           <input
-            id="contact-name"
-            name="name"
+            id="contact-naam"
+            name="naam"
             type="text"
             required
-            value={name}
-            onChange={(e) => setName(e.target.value)}
+            value={naam}
+            onChange={(e) => setNaam(e.target.value)}
             placeholder="Jouw naam"
             className="mt-2 w-full rounded-xl border border-white/15 bg-slate-900/90 px-4 py-3 text-sm text-white placeholder-slate-500 transition focus:border-blue-400 focus:outline-none"
           />
@@ -86,16 +108,16 @@ export default function ContactForm() {
 
       <div>
         <label
-          htmlFor="contact-topic"
+          htmlFor="contact-onderwerp"
           className="block text-xs font-semibold uppercase tracking-wider text-slate-300"
         >
-          Waar gaat je vraag over?
+          Waar gaat je vraag over? *
         </label>
         <select
-          id="contact-topic"
-          name="topic"
-          value={topic}
-          onChange={(e) => setTopic(e.target.value)}
+          id="contact-onderwerp"
+          name="onderwerp"
+          value={onderwerp}
+          onChange={(e) => setOnderwerp(e.target.value)}
           className="mt-2 w-full rounded-xl border border-white/15 bg-slate-900/90 px-4 py-3 text-sm text-white transition focus:border-blue-400 focus:outline-none"
         >
           <option value="Bestaande website (beheer / verbetering / SEO)">
@@ -113,26 +135,27 @@ export default function ContactForm() {
 
       <div>
         <label
-          htmlFor="contact-message"
+          htmlFor="contact-bericht"
           className="block text-xs font-semibold uppercase tracking-wider text-slate-300"
         >
           Bericht *
         </label>
         <textarea
-          id="contact-message"
-          name="message"
+          id="contact-bericht"
+          name="bericht"
           rows={4}
           required
-          value={message}
-          onChange={(e) => setMessage(e.target.value)}
-          placeholder="Vertel kort waar we je mee kunnen helpen in Almelo, Enschede, Twente of op afstand..."
+          value={bericht}
+          onChange={(e) => setBericht(e.target.value)}
+          placeholder="Vertel kort waar we je mee kunnen helpen in Overijssel, Gelderland, Noord-Brabant of op afstand..."
           className="mt-2 w-full rounded-xl border border-white/15 bg-slate-900/90 px-4 py-3 text-sm text-white placeholder-slate-500 transition focus:border-blue-400 focus:outline-none"
         />
       </div>
 
       {status === "sent" && (
         <div className="rounded-xl border border-emerald-400/30 bg-emerald-500/15 px-4 py-3 text-sm text-emerald-200">
-          Bedankt voor je bericht! We nemen zo snel mogelijk contact met je op.
+          Bedankt voor je bericht! We hebben je een bevestiging gestuurd en
+          nemen zo snel mogelijk contact met je op.
         </div>
       )}
 

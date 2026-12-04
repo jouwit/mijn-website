@@ -17,14 +17,14 @@ const posts = [
     excerpt:
       "Wordt je laptop steeds trager? Lees wat een grondige opschoonbeurt inhoudt, waar de kosten uit bestaan (€ 45/uur, no cure no pay) en hoe we helpen in Twente.",
   },
-  {
+ {
     slug: "microsoft-365-werkplekken-uitbesteden",
-    category: "Zakelijke IT & Cloud (M365)",
-    date: "2 december 2026",
+    category: "Zakelijk Advies • M365 & Azure",
+    date: "4 december 2026",
     readTime: "5 min leestijd",
-    title: "Microsoft 365 werkplekken uitbesteden: wat levert het op?",
+    title: "Microsoft 365 werkplekken uitbesteden: zo bereid je het goed voor",
     excerpt:
-      "Veel ondernemers gebruiken Outlook, Teams en SharePoint, maar missen belangrijke beveiliging zoals MFA en DMARC. Lees hoe flexibel M365-beheer werkt in Twente.",
+      "Overweeg je Microsoft 365 of Azure uit te besteden? Lees waar ondernemers in Twente vaak te veel betalen en hoe onafhankelijk advies vooraf rust en grip geeft.",
   },
 ];
 

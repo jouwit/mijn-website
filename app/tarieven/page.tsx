@@ -1,11 +1,11 @@
 import type { Metadata } from "next";
-import Header from "../../components/Header";
+import Header from "@/components/Header";
 
 export const metadata: Metadata = {
   title:
-    "Tarieven Computerhulp, Microsoft 365 & Websitebeheer | Jouw IT (Twente)",
+    "Tarieven Websitebeheer, M365/Azure Advies & Computerhulp | Jouw IT Twente",
   description:
-    "Heldere en transparante tarieven van Jouw IT in Almelo, Enschede en Twente: computerhulp aan huis (€ 45/uur, no cure no pay), zakelijke Microsoft 365 support en websitebeheer (€ 400/maand).",
+    "Transparante tarieven van Jouw IT in Almelo, Enschede en Twente: websitebeheer & verbetering (€ 400/maand of € 45/uur), onafhankelijk Microsoft 365 & Azure advies (€ 45/uur) en computerhulp aan huis (€ 45/uur, no cure no pay).",
 };
 
 const pricingPlans = [
@@ -27,38 +27,38 @@ const pricingPlans = [
     cta: "Direct hulp aanvragen →",
   },
   {
-    badge: "ZZP & Klein MKB",
-    title: "Zakelijke IT & Microsoft 365",
+    badge: "Zakelijk Advies (M365 & Azure)",
+    title: "Onafhankelijke IT-Analyse & Advies",
     description:
-      "Professionele inrichting en beheer van zakelijke e-mail, MFA-beveiliging, Intune en cloudwerkplekken zonder wurgcontract.",
+      "Wij nemen jouw Microsoft 365- en Azure-omgeving onder de loep en leveren een concreet adviesrapport + vragenlijst voor jouw uitvoerende partij.",
     price: "€ 45",
     unit: "/ uur",
-    subtext: "Exclusief btw • Of vaste projectprijs vooraf",
+    subtext: "Exclusief btw • Of vaste adviessessie vooraf",
     featured: false,
     features: [
-      "Microsoft 365 & zakelijke e-mail op eigen domein",
-      "Modern Security (MFA, Conditional Access, DMARC)",
-      "Werkplekken & laptops gebruiksklaar maken",
-      "Migraties buiten kantoortijden mogelijk",
+      "Doorlichting van huidige M365- & Azure-inrichting",
+      "Gerichte vragen & second opinion op licenties en security",
+      "Helder adviesrapport voor een uitvoerende ICT-partij",
+      "100% onafhankelijk: wij voeren zelf geen wijzigingen uit",
     ],
-    cta: "Zakelijke IT bespreken →",
+    cta: "Adviesgesprek plannen →",
   },
   {
-    badge: "Volledig Ontzorgd",
-    title: "Websitebeheer Maandpakket",
+    badge: "Bestaande Websites • Ontzorgd",
+    title: "Websitebeheer & Verbetering",
     description:
-      "Doorlopend technisch onderhoud, beveiliging, back-ups en snelle ondersteuning voor jouw zakelijke website.",
+      "Doorlopend technisch onderhoud, beveiliging, SEO-optimalisatie en ondersteuning voor jouw bestaande website — zonder dure nieuwbouw.",
     price: "€ 400",
     unit: "/ maand",
     subtext: "Exclusief btw • Maandelijks opzegbaar",
     featured: true,
     features: [
       "Wekelijkse updates, beveiliging & dagelijkse back-ups",
-      "Prioriteit bij storingen & foutmeldingen",
-      "Inclusief DNS-, SSL- en hostingbeheer",
-      "Tot 4 uur/maand aan tekst- & beeldwijzigingen",
+      "Hosting-, DNS- en SSL-beheer + prioriteit bij storingen",
+      "Doorlopende verbetering van snelheid, SEO & vindbaarheid",
+      "Tot 4 uur/maand aan inhoudelijke wijzigingen & optimalisatie",
     ],
-    cta: "Beheer aanvragen →",
+    cta: "Websitebeheer aanvragen →",
   },
 ];
 
@@ -77,9 +77,9 @@ export default function TarievenPage() {
             Heldere tarieven, geen verrassingen.
           </h1>
           <p className="mt-6 text-lg leading-8 text-slate-300">
-            Eerlijke prijzen van Jouw IT voor computerhulp, laptop opschonen,
-            zakelijke Microsoft 365-ondersteuning en websitebeheer in Almelo,
-            Enschede en omgeving.
+            Eerlijke prijzen van Jouw IT voor het beheren en verbeteren van
+            bestaande websites, onafhankelijk Microsoft 365 &amp; Azure advies
+            en computerhulp in Almelo, Enschede en omgeving.
           </p>
         </div>
       </section>
@@ -99,7 +99,7 @@ export default function TarievenPage() {
               >
                 {plan.featured && (
                   <div className="absolute -top-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full bg-blue-600 px-4 py-1 text-xs font-semibold text-white">
-                    Populair voor ondernemers
+                    Meest gekozen voor websites
                   </div>
                 )}
 
@@ -164,46 +164,49 @@ export default function TarievenPage() {
           {/* EXTRA TOELICHTING / FAQ */}
           <div className="mt-14 rounded-3xl border border-slate-200 bg-slate-50 p-8 md:p-10">
             <h2 className="text-xl font-bold text-slate-900">
-              Veelgestelde vragen over onze tarieven
+              Veelgestelde vragen over onze werkwijze &amp; tarieven
             </h2>
             <div className="mt-6 grid gap-8 md:grid-cols-3">
+              <div>
+                <h3 className="font-semibold text-slate-900">
+                  Bouwen jullie ook nieuwe websites?
+                </h3>
+                <p className="mt-2 text-sm leading-6 text-slate-600">
+                  Nee, wij bouwen geen nieuwe websites vanaf nul. Wij richten ons
+                  volledig op het{" "}
+                  <strong className="text-slate-900">
+                    beheren, beveiligen en verbeteren
+                  </strong>{" "}
+                  van jouw bestaande website (los voor € 45/uur of via ons
+                  maandpakket).
+                </p>
+              </div>
+
+              <div>
+                <h3 className="font-semibold text-slate-900">
+                  Voeren jullie Microsoft 365 &amp; Azure ook zelf uit?
+                </h3>
+                <p className="mt-2 text-sm leading-6 text-slate-600">
+                  Nee. Wij nemen je bedrijf en huidige omgeving onder de loep,
+                  stellen de juiste vragen en geven een onafhankelijk advies
+                  dat je direct kunt meenemen naar een uitvoerende partij.
+                </p>
+              </div>
+
               <div>
                 <h3 className="font-semibold text-slate-900">
                   Wat kost het opschonen van een laptop?
                 </h3>
                 <p className="mt-2 text-sm leading-6 text-slate-600">
-                  Een grondige opschoonbeurt of PC-APK valt onder ons uurtarief
-                  van <strong className="text-slate-900">€ 45 per uur</strong>{" "}
-                  en duurt gemiddeld 1 tot 1,5 uur. Lees meer in ons artikel{" "}
+                  Een grondige opschoonbeurt valt onder ons uurtarief van{" "}
+                  <strong className="text-slate-900">€ 45 per uur</strong>{" "}
+                  (gemiddeld 1 tot 1,5 uur, no cure no pay). Lees meer in{" "}
                   <a
                     href="/blog/wat-kost-een-laptop-opschonen"
                     className="font-semibold text-blue-700 underline hover:text-blue-800"
                   >
                     Wat kost een laptop opschonen?
                   </a>
-                </p>
-              </div>
-
-              <div>
-                <h3 className="font-semibold text-slate-900">
-                  Wat houdt &lsquo;No cure, no pay&rsquo; precies in?
-                </h3>
-                <p className="mt-2 text-sm leading-6 text-slate-600">
-                  Lukt het niet om jouw software- of instellingsprobleem op te
-                  lossen? Dan betaal je geen uurloon voor de poging. Eerlijk en
-                  helder vooraf.
-                </p>
-              </div>
-
-              <div>
-                <h3 className="font-semibold text-slate-900">
-                  Kan ik ook losse hulp krijgen bij mijn website?
-                </h3>
-                <p className="mt-2 text-sm leading-6 text-slate-600">
-                  Zeker. Heb je geen maandpakket nodig, maar alleen een eenmalige
-                  foutmelding, update of DNS-wijziging? Dan helpen we je gewoon
-                  op basis van <strong className="text-slate-900">€ 45 per uur</strong>{" "}
-                  (excl. btw voor zakelijk).
                 </p>
               </div>
             </div>
@@ -220,7 +223,8 @@ export default function TarievenPage() {
                 Jouw <span className="text-blue-400">IT</span>
               </p>
               <p className="mt-3 text-sm text-slate-400">
-                Websitebeheer • Computerhulp • Laptop Service • Advies
+                Websitebeheer &amp; Verbetering • M365 &amp; Azure Advies •
+                Computerhulp
               </p>
             </div>
 
@@ -248,7 +252,10 @@ export default function TarievenPage() {
 
           <div className="flex flex-col justify-between gap-4 pt-8 text-xs text-slate-500 md:flex-row">
             <p>© 2026 Jouw IT. Alle rechten voorbehouden.</p>
-            <p>Websitebeheer • Computerhulp • Laptop Service • IT-Advies</p>
+            <p>
+              Websitebeheer &amp; Verbetering • M365 &amp; Azure Advies •
+              Computerhulp Twente
+            </p>
           </div>
         </div>
       </footer>

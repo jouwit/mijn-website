@@ -1,23 +1,24 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
-import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import Footer from "@/components/Footer";
+import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
   title:
-    "Microsoft 365 werkplekken uitbesteden: zo bereid je het goed voor | Jouw IT",
+    "Microsoft 365 Werkplekken Uitbesteden? Checklist & Onafhankelijk Advies (2026) | Jouw IT",
   description:
-    "Wil je Microsoft 365 of Azure werkplekken uitbesteden in Overijssel, Gelderland of Noord-Brabant? Lees welke vragen je vooraf moet stellen en hoe onafhankelijk IT-advies dure miskopen en datalekken voorkomt.",
+    "Wil je Microsoft 365 werkplekken of beheer uitbesteden? Gebruik deze praktische checklist en lees waar ondernemers in Overijssel, Gelderland en Noord-Brabant onnodig te veel betalen.",
 };
 
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   headline:
-    "Microsoft 365 werkplekken uitbesteden: zo bereid je het goed voor",
+    "Microsoft 365 werkplekken uitbesteden: zo bereid je het goed voor (2026)",
   description:
-    "Onafhankelijk advies voor ondernemers in Overijssel, Gelderland en Noord-Brabant die Microsoft 365 of Azure willen uitbesteden: waar let je op bij licenties, security en offertes van uitvoerende partijen?",
+    "Praktische checklist en aandachtspunten voor ondernemers die Microsoft 365 werkplekken of beheer willen uitbesteden aan een ICT-leverancier.",
   datePublished: "2026-12-04",
+  dateModified: "2026-12-08",
   author: {
     "@type": "Organization",
     name: "Jouw IT",
@@ -33,7 +34,71 @@ const articleSchema = {
   },
 };
 
-export default function Microsoft365WerkplekkenPost() {
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: [
+    {
+      "@type": "Question",
+      name: "Waar moet je op letten bij het uitbesteden van Microsoft 365 werkplekken?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Let vooraf op de exacte verdeling van licentiekosten, eigendom en beheerrechten van je Microsoft 365-tenant, back-up van e-mail en SharePoint/OneDrive, opzegtermijnen en welke support wel of niet binnen het vaste maandbedrag valt.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Waarom eerst onafhankelijk advies voordat ik Microsoft 365 beheer uitbesteed?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Een uitvoerende ICT-partij verkoopt vaak ook de licenties en het beheercontract. Jouw IT voert zelf geen implementaties uit en geeft een objectieve doorlichting en vragenlijst waarmee je offertes eerlijk vergelijkt en onnodige kosten voorkomt.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Wat kost onafhankelijk Microsoft 365 advies bij Jouw IT?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Onafhankelijk zakelijk advies voor Microsoft 365 en Azure wordt aangeboden op basis van een vrijblijvende offerte op maat (prijs op aanvraag), afgestemd op het aantal gebruikers en je concrete vraagstukken.",
+      },
+    },
+  ],
+};
+
+const checklistItems = [
+  {
+    title: "1. Eigendom en beheerrechten van de Microsoft 365-tenant",
+    detail:
+      "Controleer of jouw bedrijf zelf Global Admin blijft en juridisch eigenaar is van het domein en de tenant, zodat je bij een eventuele overstap nooit vastzit.",
+  },
+  {
+    title: "2. Licentietypes per medewerker (geen onnodige E3/Business Premium)",
+    detail:
+      "Niet elke medewerker heeft dezelfde rechten of desktop-apps nodig. Laat per functie vastleggen welke licentie nodig is en hoe snel je kunt op- of afschalen.",
+  },
+  {
+    title: "3. Aparte back-up buiten Microsoft 365 om",
+    detail:
+      "Microsoft zorgt voor beschikbaarheid van het platform, maar niet voor langdurige herstelpunten bij verwijderde mappen of ransomware. Vraag hoe Exchange, Teams en SharePoint worden geback-upt.",
+  },
+  {
+    title: "4. Duidelijke grens tussen standaard beheer en meerwerk",
+    detail:
+      "Vraag op papier wat in het vaste bedrag per werkplek zit (bijv. nieuwe gebruiker aanmaken, MFA instellen, wachtwoordreset) en wat apart op nacalculatie wordt gefactureerd.",
+  },
+  {
+    title: "5. Beveiligingsbasis (MFA, Conditional Access & apparaatbeheer)",
+    detail:
+      "Laat vastleggen welke beveiligingsmaatregelen standaard worden ingericht op zakelijke én eventuele privé-telefoons of laptops.",
+  },
+  {
+    title: "6. Contractduur, indexatie en exit-afspraken",
+    detail:
+      "Controleer de looptijd van zowel het beheercontract als jaarlijkse Microsoft-licentiecommitments (NCE) en tegen welk tarief de leverancier meewerkt bij overdracht.",
+  },
+];
+
+export default function Microsoft365UitbestedenPost() {
   return (
     <main className="min-h-screen bg-white text-slate-900">
       <script
@@ -42,7 +107,14 @@ export default function Microsoft365WerkplekkenPost() {
           __html: JSON.stringify(articleSchema),
         }}
       />
-<BreadcrumbSchema
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(faqSchema),
+        }}
+      />
+
+      <BreadcrumbSchema
         items={[
           { name: "Home", url: "https://jouwit.nl" },
           { name: "Blog", url: "https://jouwit.nl/blog" },
@@ -56,220 +128,233 @@ export default function Microsoft365WerkplekkenPost() {
       <Header />
 
       {/* ARTIKEL HEADER */}
-      <section className="bg-slate-950 py-20 text-white md:py-28">
-        <div className="mx-auto max-w-3xl px-6">
-          <div className="mb-6 flex flex-wrap items-center gap-2 text-sm text-slate-400">
-            <a href="/" className="transition hover:text-white">
-              Home
+      <section className="relative overflow-hidden bg-slate-950 py-24 text-white">
+        <div className="pointer-events-none absolute -right-40 -top-40 h-[500px] w-[500px] rounded-full bg-blue-600/20 blur-3xl" />
+        <div className="relative mx-auto max-w-3xl px-6">
+          <div className="flex flex-wrap items-center gap-3 text-xs font-semibold text-blue-300">
+            <a href="/blog" className="hover:underline">
+              ← Terug naar blog
             </a>
-            <span>/</span>
-            <a href="/blog" className="transition hover:text-white">
-              Blog
-            </a>
-            <span>/</span>
-            <span className="text-blue-400">
-              Microsoft 365 werkplekken uitbesteden
-            </span>
-          </div>
-
-          <div className="mb-5 inline-flex items-center gap-3 rounded-full border border-blue-400/30 bg-blue-500/10 px-4 py-1.5 text-xs font-semibold text-blue-200">
-            <span>Zakelijk Advies • M365 &amp; Azure</span>
             <span>•</span>
-            <span>4 december 2026</span>
+            <span>ZAKELIJK ADVIES • M365 &amp; AZURE</span>
+            <span>•</span>
+            <span>Bijgewerkt: 8 december 2026</span>
           </div>
 
-          <h1 className="text-3xl font-bold leading-tight tracking-tight md:text-5xl">
+          <h1 className="mt-6 text-3xl font-bold tracking-tight md:text-5xl">
             Microsoft 365 werkplekken uitbesteden: zo bereid je het goed voor
           </h1>
 
           <p className="mt-6 text-lg leading-8 text-slate-300">
-            Overweeg je om het beheer of de inrichting van Microsoft 365 en
-            Azure uit te besteden aan een ICT-partij? Zonder goede
-            voorbereiding betaal je al snel voor overbodige licenties of mis je
-            cruciale beveiligingsafspraken. Dit moet je vooraf helder hebben.
+            Het uitbesteden van Microsoft 365-werkplekken en cloudbeheer geeft
+            rust, mits de afspraken vooraf kloppen. Met{" "}
+            <a
+              href="/diensten/zakelijk"
+              className="font-semibold text-blue-300 underline hover:text-blue-200"
+            >
+              onafhankelijk Microsoft 365 &amp; Azure advies
+            </a>{" "}
+            voorkom je dat je betaalt voor te zware licenties of onduidelijke
+            beheercontracten.
           </p>
         </div>
       </section>
 
       {/* ARTIKEL INHOUD */}
-      <article className="py-16 md:py-20">
-        <div className="mx-auto max-w-3xl space-y-10 px-6 leading-8 text-slate-700">
-          {/* SAMENVATTINGSBLOK */}
-          <div className="rounded-2xl border border-blue-100 bg-blue-50/70 p-6 md:p-8">
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-blue-700">
+      <article className="py-20">
+        <div className="mx-auto max-w-3xl space-y-12 px-6 leading-8 text-slate-700">
+          {/* DIRECT ANTWOORD VOOR AEO */}
+          <div className="rounded-3xl border border-blue-200 bg-blue-50/70 p-7 text-slate-800">
+            <p className="text-xs font-bold uppercase tracking-wider text-blue-700">
               Kort samengevat
             </p>
-            <p className="mt-2 text-base font-semibold text-slate-900">
-              Voordat je een uitvoerende ICT-partij inschakelt voor Microsoft
-              365 of Azure, loont het om jouw huidige omgeving onafhankelijk
-              door te lichten. Bij Jouw IT voeren wij zelf geen wijzigingen of
-              implementaties uit, maar leveren we een concreet adviesrapport en
-              vragenlijst (€ 45/uur excl. btw) waarmee je scherp offertes
-              vergelijkt.
+            <p className="mt-2 text-base leading-7">
+              <strong>
+                Bereid het uitbesteden van Microsoft 365 altijd voor met een
+                onafhankelijke inventarisatie
+              </strong>{" "}
+              van je huidige licenties, beheerrechten, back-up en gewenste
+              ondersteuning. Omdat uitvoerende ICT-partijen vaak ook de
+              licenties en uren verkopen, helpt een objectieve vragenlijst
+              vooraf om offertes eerlijk te vergelijken en grip te houden op
+              kosten en beveiliging.
             </p>
           </div>
 
+          {/* SECTIE 1 */}
           <section className="space-y-4">
             <h2 className="text-2xl font-bold text-slate-900 md:text-3xl">
-              Waarom ondernemers vaak te veel betalen bij uitbesteding
+              Waar gaat het in de praktijk vaak mis bij M365-beheer uitbesteden?
             </h2>
             <p>
-              Wanneer je direct bij een ICT-leverancier aanklopt voor
-              werkplekbeheer, krijg je vaak een standaard totaalpakket
-              aangeboden. In de praktijk zien we bij mkb-bedrijven en zzp&apos;ers
-              in Overijssel, Gelderland en Noord-Brabant vier terugkerende
-              valkuilen:
+              Veel mkb-bedrijven in Overijssel (o.a. Twente, Almelo en
+              Enschede), Gelderland en Noord-Brabant stappen over op een vast
+              bedrag per werkplek per maand. Zonder scherpe voorbereiding
+              ontstaan daarna vaak drie knelpunten:
             </p>
-            <ul className="list-disc space-y-2 pl-6 text-slate-700">
+            <ul className="list-disc space-y-2 pl-6">
               <li>
-                <strong>Te zware Microsoft 365-licenties:</strong> Medewerkers
-                hebben Business Premium terwijl Business Basic of Standard voor
-                hun functie ruim voldoende is — of andersom, waardoor
-                belangrijke security-functies juist ontbreken.
+                <strong>Te zware of dubbele licenties:</strong> Medewerkers
+                hebben een uitgebreid pakket terwijl een lichtere licentie
+                volstaat, of oude accounts van vertrokken collega&apos;s lopen
+                maandenlang door.
               </li>
               <li>
-                <strong>Onduidelijke afspraken over beveiliging:</strong>{" "}
-                Zaken als meervoudige verificatie (MFA), Conditional Access,
-                e-mailauthenticatie (SPF, DKIM, DMARC) en back-up van SharePoint
-                worden niet altijd standaard meegenomen.
+                <strong>Onduidelijkheid over wat &ldquo;beheer&rdquo; inhoudt:</strong>{" "}
+                Het aanpassen van een gedeelde mailbox, rechtenstructuur in
+                SharePoint of nieuwe laptop inrichten blijkt achteraf toch
+                meerwerk op nacalculatie.
               </li>
               <li>
-                <strong>Onnodige Azure-complexiteit:</strong> Oude servers of
-                koppelingen worden één-op-één naar Azure verplaatst zonder eerst
-                te kijken of het eenvoudiger en goedkoper kan.
-              </li>
-              <li>
-                <strong>Geen inzicht bij offertes:</strong> Zonder technische
-                vragenlijst is het lastig om twee offertes eerlijk naast elkaar
-                te leggen.
+                <strong>Geen onafhankelijk tegengeluid:</strong> Als dezelfde
+                partij adviseert én uitvoert, is het voor een ondernemer lastig
+                te beoordelen of voorgestelde migraties of extra modules echt
+                nodig zijn.
               </li>
             </ul>
           </section>
 
-          <section className="space-y-4">
+          {/* PRAKTISCHE CHECKLIST */}
+          <section className="space-y-5">
             <h2 className="text-2xl font-bold text-slate-900 md:text-3xl">
-              Wat Jouw IT vooraf voor jouw bedrijf in kaart brengt
+              Checklist: 6 punten om te controleren vóór je tekent
             </h2>
             <p>
-              Omdat wij zelf geen licenties verkopen en geen M365- of
-              Azure-omgevingen beheren of aanpassen, heb je met Jouw IT een
-              100% onafhankelijke sparringpartner aan jouw kant van de tafel:
+              Gebruik onderstaande checklist bij het aanvragen of vergelijken
+              van offertes voor Microsoft 365 werkplekbeheer:
             </p>
-            <ul className="list-disc space-y-2 pl-6 text-slate-700">
-              <li>
-                <strong>Doorlichting van de huidige situatie:</strong> We
-                kijken mee hoe e-mail, bestanden, rechten en apparaten nu zijn
-                georganiseerd en waar knelpunten zitten.
-              </li>
-              <li>
-                <strong>Inventarisatie van wensen &amp; risico&apos;s:</strong>{" "}
-                We stellen gerichte vragen over groei, thuiswerken,
-                informatiebeveiliging en continuïteit.
-              </li>
-              <li>
-                <strong>Adviesrapport &amp; vragenlijst op maat:</strong> Je
-                ontvangt een helder overzicht van wat er wél en niet nodig is,
-                inclusief concrete vragen voor je huidige of nieuwe
-                ICT-leverancier.
-              </li>
-              <li>
-                <strong>Controle achteraf (optioneel):</strong> Heeft de
-                uitvoerende partij het werk opgeleverd? Dan kunnen we
-                desgewenst meekijken of de gemaakte afspraken netjes zijn
-                doorgevoerd.
-              </li>
-            </ul>
-          </section>
 
-          <section className="space-y-4">
-            <h2 className="text-2xl font-bold text-slate-900 md:text-3xl">
-              Wat kost een onafhankelijke M365 &amp; Azure doorlichting?
-            </h2>
-            <p>
-              Je zit bij <strong className="text-slate-900">Jouw IT</strong>{" "}
-              nergens aan vast. Je betaalt alleen voor het adviesgesprek en de
-              uitwerking van het rapport:
-            </p>
-            <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
-              <ul className="space-y-3 text-sm text-slate-700">
-                <li className="flex justify-between gap-4 border-b border-slate-200 pb-3">
-                  <span>Onafhankelijk M365 &amp; Azure advies</span>
-                  <strong className="text-slate-900">
-                    € 45 per uur (excl. btw)
-                  </strong>
-                </li>
-                <li className="flex justify-between gap-4 border-b border-slate-200 pb-3">
-                  <span>Eigen uitvoering of licentieverkoop</span>
-                  <strong className="text-slate-900">
-                    Geen — 100% onafhankelijk
-                  </strong>
-                </li>
-                <li className="flex justify-between gap-4 border-b border-slate-200 pb-3">
-                  <span>Beschikbaarheid</span>
-                  <strong className="text-slate-900">
-                    Ma–vr 18:00–00:00 &amp; za–zo 08:00–18:00
-                  </strong>
-                </li>
-                <li className="flex justify-between gap-4">
-                  <span>Werkgebied</span>
-                  <strong className="text-slate-900">
-                    Overijssel, Gelderland &amp; Noord-Brabant
-                  </strong>
-                </li>
-              </ul>
+            <div className="space-y-4">
+              {checklistItems.map((item) => (
+                <div
+                  key={item.title}
+                  className="rounded-2xl border border-slate-200 bg-slate-50/70 p-6"
+                >
+                  <h3 className="text-base font-bold text-slate-900">
+                    {item.title}
+                  </h3>
+                  <p className="mt-2 text-sm leading-7 text-slate-600">
+                    {item.detail}
+                  </p>
+                </div>
+              ))}
             </div>
+          </section>
+
+          {/* SECTIE 3: ROL VAN JOUW IT */}
+          <section className="space-y-4">
+            <h2 className="text-2xl font-bold text-slate-900 md:text-3xl">
+              Hoe onafhankelijk advies van Jouw IT je voorbereidt
+            </h2>
             <p>
-              Lees meer over onze aanpak op de pagina{" "}
+              Bij{" "}
               <a
                 href="/diensten/zakelijk"
                 className="font-semibold text-blue-700 underline hover:text-blue-800"
               >
-                Onafhankelijk Microsoft 365 &amp; Azure Advies
+                Jouw IT Zakelijk Advies
               </a>{" "}
-              of bekijk het overzicht op onze{" "}
+              voeren wij zelf bewust geen Microsoft 365- of Azure-implementaties
+              uit en verkopen wij geen licenties. Wij lichten jouw huidige
+              omgeving en wensen door, stellen een gerichte vragenlijst op voor
+              kandidaat-leveranciers en leveren een helder adviesrapport zonder
+              vakjargon.
+            </p>
+            <p>
+              Zo ga je goed voorbereid het gesprek aan met een uitvoerende
+              ICT-partij naar keuze. Bekijk ook onze{" "}
               <a
                 href="/tarieven"
                 className="font-semibold text-blue-700 underline hover:text-blue-800"
               >
-                tarievenpagina
+                tarieven en werkwijze
+              </a>{" "}
+              of lees meer over onze{" "}
+              <a
+                href="/regio/overijssel"
+                className="font-semibold text-blue-700 underline hover:text-blue-800"
+              >
+                zakelijke ondersteuning in Twente en Overijssel
               </a>
               .
             </p>
           </section>
 
+          {/* VEELGESTELDE VRAGEN */}
+          <section className="space-y-4">
+            <h2 className="text-2xl font-bold text-slate-900 md:text-3xl">
+              Veelgestelde vragen over Microsoft 365 uitbesteden
+            </h2>
+            <div className="space-y-4">
+              <div className="rounded-2xl border border-slate-200 p-6">
+                <h3 className="text-base font-bold text-slate-900">
+                  Waar moet je op letten bij het uitbesteden van Microsoft 365
+                  werkplekken?
+                </h3>
+                <p className="mt-2 text-sm leading-7 text-slate-600">
+                  Let vooraf op de exacte verdeling van licentiekosten, eigendom
+                  en beheerrechten van je Microsoft 365-tenant, back-up van
+                  e-mail en SharePoint/OneDrive, opzegtermijnen en welke support
+                  wel of niet binnen het vaste maandbedrag valt.
+                </p>
+              </div>
+
+              <div className="rounded-2xl border border-slate-200 p-6">
+                <h3 className="text-base font-bold text-slate-900">
+                  Waarom eerst onafhankelijk advies voordat ik Microsoft 365
+                  beheer uitbesteed?
+                </h3>
+                <p className="mt-2 text-sm leading-7 text-slate-600">
+                  Een uitvoerende ICT-partij verkoopt vaak ook de licenties en
+                  het beheercontract. Jouw IT voert zelf geen implementaties uit
+                  en geeft een objectieve doorlichting en vragenlijst waarmee je
+                  offertes eerlijk vergelijkt en onnodige kosten voorkomt.
+                </p>
+              </div>
+
+              <div className="rounded-2xl border border-slate-200 p-6">
+                <h3 className="text-base font-bold text-slate-900">
+                  Wat kost onafhankelijk Microsoft 365 advies bij Jouw IT?
+                </h3>
+                <p className="mt-2 text-sm leading-7 text-slate-600">
+                  Onafhankelijk zakelijk advies voor Microsoft 365 en Azure
+                  wordt aangeboden op basis van een vrijblijvende offerte op
+                  maat (prijs op aanvraag), afgestemd op het aantal gebruikers
+                  en je concrete vraagstukken.
+                </p>
+              </div>
+            </div>
+          </section>
+
           {/* CTA BLOK */}
           <div className="rounded-3xl bg-blue-700 p-8 text-white shadow-xl shadow-blue-900/15 md:p-10">
-            <p className="text-xs font-bold uppercase tracking-[0.2em] text-blue-200">
-              Eerst scherp advies, daarna laten uitvoeren
-            </p>
-            <h2 className="mt-3 text-2xl font-bold md:text-3xl">
-              Laat jouw Microsoft 365 &amp; Azure plannen eerst onafhankelijk
-              toetsen.
+            <h2 className="text-2xl font-bold md:text-3xl">
+              Ga goed voorbereid het gesprek aan met je ICT-leverancier
             </h2>
-            <p className="mt-4 leading-7 text-blue-100">
-              Plan een vrijblijvend kennismakingsgesprek in Overijssel,
-              Gelderland en Noord-Brabant of op afstand, zodat je met een
-              helder verhaal naar een uitvoerende partij stapt.
+            <p className="mt-3 leading-7 text-blue-100">
+              Wil je een onafhankelijke blik op je Microsoft 365- of
+              Azure-omgeving in Overijssel, Gelderland, Noord-Brabant of op
+              afstand? Vraag vrijblijvend een kennismaking of offerte aan.
             </p>
-            <div className="mt-7 flex flex-wrap gap-4">
+            <div className="mt-6 flex flex-wrap gap-4">
               <a
                 href="/#contact"
                 className="rounded-xl bg-white px-6 py-3.5 font-semibold text-blue-700 transition hover:bg-blue-50"
               >
-                Adviesgesprek plannen →
+                Vrijblijvend adviesgesprek plannen →
               </a>
               <a
                 href="/diensten/zakelijk"
                 className="rounded-xl border border-white/30 px-6 py-3.5 font-semibold text-white transition hover:bg-white/10"
               >
-                Meer over M365/Azure advies
+                Bekijk zakelijk advies
               </a>
             </div>
           </div>
         </div>
       </article>
 
-    <Footer />
+      <Footer />
     </main>
   );
 }

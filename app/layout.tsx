@@ -21,35 +21,33 @@ export const metadata: Metadata = {
     template: "%s | Jouw IT",
   },
   description:
-    "Jouw IT in Overijssel, Gelderland en Noord-Brabant: beheer en verbetering van bestaande websites, onafhankelijk Microsoft 365 & Azure advies en computerhulp (€ 45/uur, no cure no pay). Ook 's avonds en in het weekend.",
+    "Praktische IT-ondersteuning in Overijssel (o.a. Twente, Almelo en Enschede), Gelderland en Noord-Brabant: beheer en verbetering van bestaande websites (vanaf € 399), onafhankelijk Microsoft 365 & Azure advies (offerte op maat) en computerhulp (€ 45/uur, min. 30 min, no cure no pay, geen voorrijkosten in Almelo e.o.).",
   alternates: {
     canonical: "./",
   },
   openGraph: {
+    type: "website",
+    locale: "nl_NL",
+    url: "https://jouwit.nl",
+    siteName: "Jouw IT",
     title:
       "Jouw IT | Websitebeheer & Verbetering, M365/Azure Advies & Computerhulp",
     description:
-      "Bestaande websites beheren en verbeteren (onderhoud, snelheid, SEO), onafhankelijk Microsoft 365 & Azure advies en computerhulp (€ 45/uur) in Overijssel, Gelderland en Noord-Brabant.",
-    url: "https://jouwit.nl",
-    siteName: "Jouw IT",
-    locale: "nl_NL",
-    type: "website",
+      "Bestaande websites beheren en versnellen (vanaf € 399), onafhankelijk M365 & Azure advies (offerte op maat) en computerhulp (€ 45/uur, min. 30 min, geen voorrijkosten in Almelo e.o.) in Overijssel, Gelderland en Noord-Brabant.",
   },
 };
 
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
-  "@id": "https://jouwit.nl/#organization",
   name: "Jouw IT",
   url: "https://jouwit.nl",
-  logo: "https://jouwit.nl/logo-jouw-it.png",
   email: "info@jouwit.nl",
-  description:
-    "IT-dienstverlener in Overijssel, Gelderland en Noord-Brabant voor het beheren en verbeteren van bestaande websites (onderhoud, snelheid, SEO & campagnes), onafhankelijk Microsoft 365 & Azure advies en computerhulp (€ 45/uur, no cure no pay).",
-  priceRange: "€€",
   areaServed: [
     { "@type": "AdministrativeArea", name: "Overijssel" },
+    { "@type": "Place", name: "Twente" },
+    { "@type": "City", name: "Almelo" },
+    { "@type": "City", name: "Enschede" },
     { "@type": "AdministrativeArea", name: "Gelderland" },
     { "@type": "AdministrativeArea", name: "Noord-Brabant" },
   ],
@@ -58,7 +56,7 @@ const localBusinessSchema = {
       "@type": "OpeningHoursSpecification",
       dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
       opens: "18:00",
-      closes: "23:59",
+      closes: "00:00",
     },
     {
       "@type": "OpeningHoursSpecification",
@@ -67,58 +65,51 @@ const localBusinessSchema = {
       closes: "18:00",
     },
   ],
-  knowsAbout: [
-    "Websitebeheer en website-optimalisatie",
-    "Technische SEO en vindbaarheid",
-    "Onafhankelijk Microsoft 365 advies",
-    "Onafhankelijk Azure advies",
-    "Computerhulp en laptop opschonen",
-  ],
   hasOfferCatalog: {
     "@type": "OfferCatalog",
-    name: "Diensten van Jouw IT",
+    name: "IT-diensten Jouw IT",
     itemListElement: [
       {
         "@type": "Offer",
-        itemOffered: {
-          "@type": "Service",
-          name: "Websitebeheer, Verbetering & Vindbaarheid",
-          url: "https://jouwit.nl/diensten/websites",
-          description:
-            "Technisch onderhoud, snelheidsoptimalisatie, SEO en ondersteuning voor bestaande websites (geen nieuwbouw).",
-        },
+        name: "Computerhulp & Laptop Service (Particulier)",
+        price: "45.00",
+        priceCurrency: "EUR",
+        description:
+          "Laptop en pc opschonen, versnellen en hulp bij software, wifi en printers (€ 45/uur incl. btw, minimale afname 30 minuten, no cure no pay op software, geen voorrijkosten in Almelo en omstreken).",
       },
       {
         "@type": "Offer",
-        itemOffered: {
-          "@type": "Service",
-          name: "Onafhankelijk Microsoft 365 & Azure Advies",
-          url: "https://jouwit.nl/diensten/zakelijk",
-          description:
-            "Onafhankelijke analyse, gerichte vragenlijst en adviesrapport voor M365 en Azure zonder eigen implementatie.",
-        },
+        name: "Onafhankelijk Microsoft 365 & Azure Advies (Zakelijk)",
+        description:
+          "Prijs op aanvraag (offerte op maat) voor onafhankelijke analyse, vragenlijst en adviesrapport. Geen eigen implementatie of licentieverkoop.",
       },
       {
         "@type": "Offer",
-        itemOffered: {
-          "@type": "Service",
-          name: "Computerhulp & Laptop Service",
-          url: "https://jouwit.nl/diensten/computerhulp",
-          description:
-            "Laptop en pc opschonen, versnellen en hulp bij software, wifi en printers (€ 45/uur, no cure no pay).",
+        name: "Websitebeheer, Verbetering & SEO (Bestaande websites)",
+        priceSpecification: {
+          "@type": "PriceSpecification",
+          minPrice: "399.00",
+          priceCurrency: "EUR",
+          valueAddedTaxIncluded: false,
         },
+        description:
+          "Vanaf € 399 excl. btw voor technisch onderhoud, snelheidsoptimalisatie en vindbaarheid van bestaande websites (geen nieuwbouw).",
       },
     ],
   },
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
     <html
       lang="nl"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">
+      <body className="flex min-h-full flex-col">
         {/* Google Tag / Analytics */}
         <Script
           src="https://www.googletagmanager.com/gtm.js?id=GTM-WB5Z5CK3"

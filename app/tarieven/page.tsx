@@ -4,9 +4,10 @@ import Footer from "@/components/Footer";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "Tarieven | Computerhulp, M365/Azure Advies & Websitebeheer | Jouw IT",
+  title:
+    "Tarieven Computerhulp aan Huis: € 45/uur (Geen Voorrijkosten Almelo e.o.) | Jouw IT",
   description:
-    "Heldere tarieven van Jouw IT: particuliere computerhulp voor € 45/uur (min. 30 min, no cure no pay, geen voorrijkosten in Almelo e.o.), zakelijk M365 & Azure advies op offertebasis en websitebeheer vanaf € 399.",
+    "Direct heldere tarieven: computerhulp aan huis voor € 45/uur (min. 30 min, no cure no pay, € 0 voorrijkosten in Almelo e.o.). Websitebeheer vanaf € 399. Bekijk alle prijzen.",
 };
 
 const offerCatalogSchema = {
@@ -44,6 +45,37 @@ const offerCatalogSchema = {
   ],
 };
 
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: [
+    {
+      "@type": "Question",
+      name: "Hoe werkt de minimale afname van 30 minuten bij particulieren?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Voor particuliere computerhulp geldt een minimale afname van 30 minuten (€ 22,50 incl. btw). Duurt een klus langer dan een half uur, dan rekenen we daarna per kwartier (€ 11,25) af.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Waar gelden geen voorrijkosten?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "In Almelo en omstreken rekenen wij geen voorrijkosten. Woon of werk je verder weg in Overijssel, Gelderland of Noord-Brabant, dan kijken we eerst of we je direct op afstand kunnen helpen of spreken we vooraf een heldere reiskostenvergoeding af.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Hoe komt een offerte voor zakelijk M365 & Azure advies tot stand?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Elke bedrijfsomgeving verschilt in omvang, aantal gebruikers en vraagstukken. Na een korte kennismaking waarin je jouw situatie toelicht, ontvang je een vrijblijvende offerte met een vaste prijsopgave voor de analyse en het adviesrapport.",
+      },
+    },
+  ],
+};
+
 export default function TarievenPage() {
   return (
     <main className="min-h-screen bg-white text-slate-900">
@@ -51,6 +83,12 @@ export default function TarievenPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(offerCatalogSchema),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(faqSchema),
         }}
       />
 

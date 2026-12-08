@@ -1,12 +1,44 @@
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
   title:
-    "Onafhankelijk Microsoft 365 & Azure Advies | Second Opinion | Jouw IT",
+    "Microsoft 365 & Azure Uitbesteden? Eerst Onafhankelijk Advies | Jouw IT",
   description:
-    "Onafhankelijke doorlichting en advies over Microsoft 365 en Azure voor ondernemers in Overijssel, Gelderland en Noord-Brabant. Geen eigen implementatie — wel een helder adviesrapport en gerichte vragen voor jouw uitvoerende IT-partij.",
+    "Voorkom te hoge licentie- en beheerkosten bij het uitbesteden van Microsoft 365 werkplekken. Onafhankelijke analyse, vragenlijst en adviesrapport in Overijssel, Gelderland & Noord-Brabant.",
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: [
+    {
+      "@type": "Question",
+      name: "Waarom eerst onafhankelijk advies voordat ik Microsoft 365 werkplekken uitbesteed?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Veel bedrijven betalen ongemerkt voor overbodige licenties of onduidelijke beheerafspraken. Jouw IT voert zelf geen implementaties uit en geeft een objectieve analyse en vragenlijst waarmee je gericht een uitvoerende partij kiest of aanstuurt.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Voert Jouw IT zelf het Microsoft 365- of Azure-beheer uit?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Nee, Jouw IT richt zich puur op onafhankelijk advies, doorlichting en voorbereiding. Zo blijft ons advies objectief en zonder eigen verkoopbelang op licenties of migratietrajecten.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "In welke regio's geeft Jouw IT zakelijk IT-advies?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Wij helpen ondernemers en organisaties in Overijssel, Gelderland en Noord-Brabant, zowel op locatie als op afstand.",
+      },
+    },
+  ],
 };
 
 const whatWeInspect = [
@@ -35,6 +67,24 @@ const whatWeInspect = [
 export default function ZakelijkAdviesPage() {
   return (
     <main className="min-h-screen bg-white text-slate-900">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(faqSchema),
+        }}
+      />
+
+      <BreadcrumbSchema
+        items={[
+          { name: "Home", url: "https://jouwit.nl" },
+          { name: "Diensten", url: "https://jouwit.nl/#diensten" },
+          {
+            name: "Zakelijk Advies (M365 & Azure)",
+            url: "https://jouwit.nl/diensten/zakelijk",
+          },
+        ]}
+      />
+
       <Header />
 
       {/* HERO */}
@@ -82,13 +132,39 @@ export default function ZakelijkAdviesPage() {
               Eerst scherp analyseren en adviseren, daarna laten uitvoeren.
             </h2>
             <p className="mt-4 leading-7 text-slate-700">
-              Bij Microsoft 365 en Azure draait het voor ondernemers in
-              Overijssel, Gelderland en Noord-Brabant om overzicht, veiligheid
-              en kostenbeheersing. Omdat wij zelf geen licenties verkopen en
-              geen implementaties of beheer op M365/Azure uitvoeren, krijg je van
-              ons een onafhankelijk verhaal: wat is nu logisch, wat kan wachten
-              en waar moet een uitvoerende partij concreet op worden
-              afgerekend?
+              Bij Microsoft 365 en Azure draait het voor ondernemers in{" "}
+              <a
+                href="/regio/overijssel"
+                className="font-semibold text-blue-700 underline hover:text-blue-800"
+              >
+                Overijssel
+              </a>
+              ,{" "}
+              <a
+                href="/regio/gelderland"
+                className="font-semibold text-blue-700 underline hover:text-blue-800"
+              >
+                Gelderland
+              </a>{" "}
+              en{" "}
+              <a
+                href="/regio/noord-brabant"
+                className="font-semibold text-blue-700 underline hover:text-blue-800"
+              >
+                Noord-Brabant
+              </a>{" "}
+              om overzicht, veiligheid en kostenbeheersing. Omdat wij zelf geen
+              licenties verkopen en geen implementaties of beheer op M365/Azure
+              uitvoeren, krijg je van ons een onafhankelijk verhaal: wat is nu
+              logisch, wat kan wachten en waar moet een uitvoerende partij
+              concreet op worden afgerekend? Lees ook meer over{" "}
+              <a
+                href="/blog/microsoft-365-werkplekken-uitbesteden"
+                className="font-semibold text-blue-700 underline hover:text-blue-800"
+              >
+                Microsoft 365 werkplekken uitbesteden
+              </a>
+              .
             </p>
           </div>
 
@@ -174,6 +250,50 @@ export default function ZakelijkAdviesPage() {
             </div>
           </div>
 
+          {/* FAQ */}
+          <div className="mt-16">
+            <h2 className="text-2xl font-bold text-slate-900 md:text-3xl">
+              Veelgestelde vragen over onafhankelijk M365 &amp; Azure advies
+            </h2>
+            <div className="mt-6 space-y-4">
+              <div className="rounded-2xl border border-slate-200 p-6">
+                <h3 className="text-base font-bold text-slate-900">
+                  Waarom eerst onafhankelijk advies voordat ik Microsoft 365
+                  werkplekken uitbesteed?
+                </h3>
+                <p className="mt-2 text-sm leading-7 text-slate-600">
+                  Veel bedrijven betalen ongemerkt voor overbodige licenties of
+                  onduidelijke beheerafspraken. Jouw IT voert zelf geen
+                  implementaties uit en geeft een objectieve analyse en
+                  vragenlijst waarmee je gericht een uitvoerende partij kiest of
+                  aanstuurt.
+                </p>
+              </div>
+
+              <div className="rounded-2xl border border-slate-200 p-6">
+                <h3 className="text-base font-bold text-slate-900">
+                  Voert Jouw IT zelf het Microsoft 365- of Azure-beheer uit?
+                </h3>
+                <p className="mt-2 text-sm leading-7 text-slate-600">
+                  Nee, Jouw IT richt zich puur op onafhankelijk advies,
+                  doorlichting en voorbereiding. Zo blijft ons advies objectief
+                  en zonder eigen verkoopbelang op licenties of
+                  migratietrajecten.
+                </p>
+              </div>
+
+              <div className="rounded-2xl border border-slate-200 p-6">
+                <h3 className="text-base font-bold text-slate-900">
+                  In welke regio&apos;s geeft Jouw IT zakelijk IT-advies?
+                </h3>
+                <p className="mt-2 text-sm leading-7 text-slate-600">
+                  Wij helpen ondernemers en organisaties in Overijssel,
+                  Gelderland en Noord-Brabant, zowel op locatie als op afstand.
+                </p>
+              </div>
+            </div>
+          </div>
+
           {/* CTA */}
           <div className="mt-16 rounded-3xl bg-blue-700 p-8 text-white shadow-xl shadow-blue-900/15 md:p-10">
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-blue-200">
@@ -205,7 +325,7 @@ export default function ZakelijkAdviesPage() {
         </div>
       </section>
 
-  <Footer />
+      <Footer />
     </main>
   );
 }

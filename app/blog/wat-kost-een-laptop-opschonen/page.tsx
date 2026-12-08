@@ -4,9 +4,9 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "Wat kost een laptop opschonen? Uitleg & richtprijzen | Jouw IT",
+  title: "Laptop Opschonen Kosten (2026): € 45/uur, No Cure No Pay | Jouw IT",
   description:
-    "Benieuwd naar de kosten voor het opschonen van een trage laptop? Lees wat een professionele opschoonbeurt inhoudt, wat het kost (€ 45/uur, no cure no pay) en hoe wij helpen in Overijssel, Gelderland en Noord-Brabant.",
+    "Wat kost een laptop opschonen en sneller maken? Bij Jouw IT betaal je € 45/uur (min. 30 min = € 22,50), no cure no pay en geen voorrijkosten in Almelo en omstreken.",
 };
 
 const articleSchema = {
@@ -31,6 +31,37 @@ const articleSchema = {
   },
 };
 
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: [
+    {
+      "@type": "Question",
+      name: "Wat kost het om een laptop te laten opschonen?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Bij Jouw IT betaal je € 45 per uur (inclusief btw) met een minimale afname van 30 minuten (€ 22,50). Op softwareproblemen geldt no cure, no pay en in Almelo en omstreken rekenen wij geen voorrijkosten.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Hoe lang duurt het opschonen van een trage laptop?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Een standaard opschoonbeurt van opstartprogramma's, tijdelijke bestanden en updates duurt vaak 30 tot 60 minuten, afhankelijk van de staat van het systeem en eventuele achterstallige updates.",
+      },
+    },
+    {
+      "@type": "Question",
+      name: "Wat als het opschonen van de laptop niet helpt?",
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: "Voor softwarematige problemen hanteren wij no cure, no pay. Als een hardwareonderdeel (zoals een verouderde SSD of accu) de oorzaak is, bespreken we dit eerlijk vooraf.",
+      },
+    },
+  ],
+};
+
 export default function LaptopOpschonenKostenPost() {
   return (
     <main className="min-h-screen bg-white text-slate-900">
@@ -38,6 +69,12 @@ export default function LaptopOpschonenKostenPost() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(articleSchema),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(faqSchema),
         }}
       />
 
@@ -80,9 +117,15 @@ export default function LaptopOpschonenKostenPost() {
 
           <p className="mt-6 text-lg leading-8 text-slate-300">
             Doet je laptop er minuten over om op te starten of loopt je browser
-            steeds vast? Vaak hoef je helemaal geen dure nieuwe laptop te kopen
-            en is een grondige opschoonbeurt voldoende. Dit kun je verwachten qua
-            aanpak en kosten.
+            steeds vast? Bekijk direct onze{" "}
+            <a
+              href="/tarieven"
+              className="font-semibold text-blue-300 underline hover:text-blue-200"
+            >
+              tarieven voor computerhulp aan huis
+            </a>
+            : vaak is een grondige opschoonbeurt voldoende en hoef je geen dure
+            nieuwe laptop te kopen.
           </p>
         </div>
       </section>
@@ -97,9 +140,9 @@ export default function LaptopOpschonenKostenPost() {
             </p>
             <p className="mt-2 text-base font-semibold text-slate-900">
               Bij Jouw IT betaal je voor het opschonen van een laptop of pc een
-              helder uurtarief van € 45 per uur (inclusief btw). Een complete
-              opschoonbeurt duurt gemiddeld 1 tot 1,5 uur, met no cure, no pay
-              garantie.
+              helder uurtarief van € 45 per uur (inclusief btw, minimale afname
+              30 minuten = € 22,50), met no cure, no pay op softwareproblemen
+              en geen voorrijkosten in Almelo en omstreken.
             </p>
           </div>
 
@@ -183,12 +226,18 @@ export default function LaptopOpschonenKostenPost() {
                 <li className="flex justify-between gap-4 border-b border-slate-200 pb-3">
                   <span>Uurtarief computerhulp &amp; opschonen</span>
                   <strong className="text-slate-900">
-                    € 45 per uur (incl. btw)
+                    € 45 per uur (incl. btw, min. 30 min)
+                  </strong>
+                </li>
+                <li className="flex justify-between gap-4 border-b border-slate-200 pb-3">
+                  <span>Voorrijkosten</span>
+                  <strong className="text-slate-900">
+                    Geen in Almelo en omstreken
                   </strong>
                 </li>
                 <li className="flex justify-between gap-4 border-b border-slate-200 pb-3">
                   <span>Gemiddelde duur laptop opschonen</span>
-                  <strong className="text-slate-900">1 tot 1,5 uur</strong>
+                  <strong className="text-slate-900">30 tot 90 minuten</strong>
                 </li>
                 <li className="flex justify-between gap-4 border-b border-slate-200 pb-3">
                   <span>Beschikbaarheid</span>
@@ -198,7 +247,9 @@ export default function LaptopOpschonenKostenPost() {
                 </li>
                 <li className="flex justify-between gap-4">
                   <span>Zekerheid</span>
-                  <strong className="text-slate-900">No cure, no pay</strong>
+                  <strong className="text-slate-900">
+                    No cure, no pay (software)
+                  </strong>
                 </li>
               </ul>
             </div>
@@ -214,6 +265,49 @@ export default function LaptopOpschonenKostenPost() {
               </a>
               .
             </p>
+          </section>
+
+          {/* VEELGESTELDE VRAGEN */}
+          <section className="space-y-4">
+            <h2 className="text-2xl font-bold text-slate-900 md:text-3xl">
+              Veelgestelde vragen over laptop opschonen en kosten
+            </h2>
+            <div className="space-y-4">
+              <div className="rounded-2xl border border-slate-200 p-6">
+                <h3 className="text-base font-bold text-slate-900">
+                  Wat kost het om een laptop te laten opschonen?
+                </h3>
+                <p className="mt-2 text-sm leading-7 text-slate-600">
+                  Bij Jouw IT betaal je € 45 per uur (inclusief btw) met een
+                  minimale afname van 30 minuten (€ 22,50). Op softwareproblemen
+                  geldt no cure, no pay en in Almelo en omstreken rekenen wij
+                  geen voorrijkosten.
+                </p>
+              </div>
+
+              <div className="rounded-2xl border border-slate-200 p-6">
+                <h3 className="text-base font-bold text-slate-900">
+                  Hoe lang duurt het opschonen van een trage laptop?
+                </h3>
+                <p className="mt-2 text-sm leading-7 text-slate-600">
+                  Een standaard opschoonbeurt van opstartprogramma&apos;s,
+                  tijdelijke bestanden en updates duurt vaak 30 tot 60 minuten,
+                  afhankelijk van de staat van het systeem en eventuele
+                  achterstallige updates.
+                </p>
+              </div>
+
+              <div className="rounded-2xl border border-slate-200 p-6">
+                <h3 className="text-base font-bold text-slate-900">
+                  Wat als het opschonen van de laptop niet helpt?
+                </h3>
+                <p className="mt-2 text-sm leading-7 text-slate-600">
+                  Voor softwarematige problemen hanteren wij no cure, no pay. Als
+                  een hardwareonderdeel (zoals een verouderde SSD of accu) de
+                  oorzaak is, bespreken we dit eerlijk vooraf.
+                </p>
+              </div>
+            </div>
           </section>
 
           {/* CTA BLOK */}

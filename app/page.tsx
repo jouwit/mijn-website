@@ -5,50 +5,65 @@ import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
   title:
-    "Jouw IT | Websitebeheer & Verbetering, M365/Azure Advies & Computerhulp | Overijssel, Gelderland & Noord-Brabant",
+    "Jouw IT | Websitebeheer & Verbetering, M365/Azure Advies & Computerhulp",
   description:
-    "Jouw IT in Overijssel, Gelderland en Noord-Brabant: wij beheren en verbeteren bestaande websites (onderhoud, snelheid, SEO & campagnes), geven onafhankelijk Microsoft 365 & Azure advies en bieden computerhulp (€ 45/uur).",
+    "Jouw IT in Overijssel (o.a. Twente, Almelo & Enschede), Gelderland en Noord-Brabant: websitebeheer & SEO vanaf € 399, onafhankelijk Microsoft 365 & Azure advies (offerte op maat) en computerhulp (€ 45/uur, min. 30 min, geen voorrijkosten in Almelo e.o.).",
 };
 
 const services = [
   {
-    badge: "Bestaande Websites",
+    badge: "Bestaande Websites • Vanaf € 399",
     title: "Websitebeheer, Verbetering & Vindbaarheid",
     description:
-      "Geen dure nieuwbouw, maar het veilig houden, versnellen en doorontwikkelen van jouw bestaande website. Inclusief hosting, onderhoud, SEO/AEO en ondersteuning rond online campagnes.",
+      "Geen dure nieuwbouw, maar jouw huidige website veilig houden, versnellen en beter vindbaar maken in Google. Inclusief onderhoud, SEO/AEO en campagne-ondersteuning.",
     highlights: [
       "Updates, back-ups, SSL, DNS & hostingbeheer",
       "Snelheid, conversie & technische SEO verbeteren",
-      "Koppeling & optimalisatie voor Google/Meta Ads & analytics",
+      "Koppeling & optimalisatie voor Google/Meta Ads & GA4",
     ],
     href: "/diensten/websites",
     cta: "Bekijk websitebeheer →",
   },
   {
-    badge: "Zakelijk Advies",
+    badge: "Zakelijk Advies • Offerte op maat",
     title: "Onafhankelijk Microsoft 365 & Azure Advies",
     description:
-      "Wij nemen jouw bedrijf en huidige M365- of Azure-omgeving onder de loep, stellen gerichte vragen en leveren een helder adviesrapport. Zelf implementeren wij niets — je neemt ons advies mee naar jouw uitvoerende partij.",
+      "Objectieve doorlichting van jouw M365- of Azure-omgeving met een gerichte vragenlijst en concreet adviesrapport. Zelf implementeren wij niets — je neemt het advies mee naar jouw uitvoerende partij.",
     highlights: [
-      "Onafhankelijke analyse & second opinion",
+      "Onafhankelijke analyse & second opinion op licenties",
       "Gerichte vragenlijst voor jouw wensen en risico's",
-      "Concreet adviesrapport voor een uitvoerende ICT-partij",
+      "Concreet adviesrapport zonder eigen verkoopbelang",
     ],
     href: "/diensten/zakelijk",
     cta: "Lees meer over M365/Azure advies →",
   },
   {
-    badge: "Particulier & Hulp",
+    badge: "Particulier • € 45/uur",
     title: "Computerhulp & Laptop Service",
     description:
-      "Persoonlijke hulp in Overijssel, Gelderland en Noord-Brabant of op afstand. Van trage laptops opschonen tot wifi, printers en back-ups — ook 's avonds en in het weekend.",
+      "Persoonlijke hulp aan huis of op afstand in Overijssel, Gelderland en Noord-Brabant. Van trage laptops opschonen tot wifi, e-mail en printers — ook 's avonds en in het weekend.",
     highlights: [
-      "Laptop & PC grondig opschonen en versnellen",
-      "Helder uurtarief van € 45/uur (incl. btw)",
+      "€ 45/uur incl. btw (minimale afname 30 minuten)",
+      "Geen voorrijkosten in Almelo en omstreken",
       "No cure, no pay garantie op softwareproblemen",
     ],
     href: "/diensten/computerhulp",
     cta: "Bekijk computerhulp →",
+  },
+];
+
+const pillars = [
+  {
+    title: "Geen onnodige nieuwbouw",
+    text: "Een bestaande website hoeft zelden opnieuw gebouwd te worden. Met gericht onderhoud, snelheidsoptimalisatie en SEO haal je veel meer uit je huidige site.",
+  },
+  {
+    title: "Onafhankelijk M365 & Azure advies",
+    text: "Omdat wij zelf geen migraties uitvoeren en geen licenties verkopen, krijg je een objectieve analyse waarmee je sterk staat richting een uitvoerende ICT-partij.",
+  },
+  {
+    title: "Flexibel & regionaal bereikbaar",
+    text: "Actief in Twente (Almelo, Enschede, Hengelo), Overijssel, Gelderland en Noord-Brabant — ook 's avonds (18:00–00:00) en in het weekend.",
   },
 ];
 
@@ -65,7 +80,7 @@ export default function HomePage() {
         <div className="relative mx-auto max-w-6xl px-6">
           <div className="max-w-3xl">
             <span className="inline-block rounded-full border border-blue-400/30 bg-blue-500/10 px-4 py-2 text-xs font-semibold tracking-wider text-blue-200">
-              OVERIJSSEL • GELDERLAND • NOORD-BRABANT
+              OVERIJSSEL (TWENTE) • GELDERLAND • NOORD-BRABANT
             </span>
 
             <h1 className="mt-6 text-4xl font-extrabold leading-tight tracking-tight md:text-6xl">
@@ -75,11 +90,10 @@ export default function HomePage() {
             </h1>
 
             <p className="mt-6 text-lg leading-8 text-slate-300 md:text-xl">
-              Jouw IT houdt het helder en eerlijk: wij bouwen geen nieuwe
-              websites en voeren geen M365-migraties uit, maar zorgen wél voor
-              het beheer en de verbetering van jouw huidige website, geven
-              onafhankelijk advies voor jouw IT-omgeving en helpen je snel bij
-              laptop- en computerproblemen.
+              Jouw IT houdt het helder: wij bouwen geen nieuwe websites en
+              voeren geen M365-migraties uit, maar zorgen wél voor beheer en
+              optimalisatie van jouw huidige website, onafhankelijk IT-advies
+              en snelle computerhulp aan huis of op afstand.
             </p>
 
             <div className="mt-9 flex flex-wrap gap-4">
@@ -111,9 +125,28 @@ export default function HomePage() {
               Drie duidelijke pijlers, zonder onnodige omwegen.
             </h2>
             <p className="mt-4 leading-7 text-slate-600">
-              Of je nu jouw bestaande website beter wilt laten presteren, een
-              onafhankelijke blik zoekt op Microsoft 365 &amp; Azure, of directe
-              computerhulp zoekt in Overijssel, Gelderland en Noord-Brabant.
+              Actief in{" "}
+              <a
+                href="/regio/overijssel"
+                className="font-semibold text-blue-700 underline hover:text-blue-800"
+              >
+                Overijssel (o.a. Twente, Almelo &amp; Enschede)
+              </a>
+              ,{" "}
+              <a
+                href="/regio/gelderland"
+                className="font-semibold text-blue-700 underline hover:text-blue-800"
+              >
+                Gelderland
+              </a>{" "}
+              en{" "}
+              <a
+                href="/regio/noord-brabant"
+                className="font-semibold text-blue-700 underline hover:text-blue-800"
+              >
+                Noord-Brabant
+              </a>
+              .
             </p>
           </div>
 
@@ -174,40 +207,19 @@ export default function HomePage() {
           </div>
 
           <div className="mt-12 grid gap-8 md:grid-cols-3">
-            <div className="rounded-3xl border border-slate-200 bg-white p-8">
-              <h3 className="text-xl font-bold text-slate-900">
-                Geen onnodige nieuwbouw
-              </h3>
-              <p className="mt-3 text-sm leading-7 text-slate-600">
-                Een bestaande website hoeft zelden volledig opnieuw gebouwd te
-                worden. Met gericht technisch onderhoud, snelheidsoptimalisatie,
-                SEO en slimme aanpassingen haal je veel meer uit je huidige
-                site.
-              </p>
-            </div>
-
-            <div className="rounded-3xl border border-slate-200 bg-white p-8">
-              <h3 className="text-xl font-bold text-slate-900">
-                100% onafhankelijk M365 &amp; Azure advies
-              </h3>
-              <p className="mt-3 text-sm leading-7 text-slate-600">
-                Omdat wij zelf geen M365- of Azure-implementaties uitvoeren en
-                geen licenties verkopen, krijg je een objectieve analyse en
-                vragenlijst waarmee je sterk staat richting een uitvoerende
-                partij.
-              </p>
-            </div>
-
-            <div className="rounded-3xl border border-slate-200 bg-white p-8">
-              <h3 className="text-xl font-bold text-slate-900">
-                Flexibel &amp; regionaal bereikbaar
-              </h3>
-              <p className="mt-3 text-sm leading-7 text-slate-600">
-                Actief in Overijssel, Gelderland en Noord-Brabant — ook in de
-                avonduren (18:00–00:00) en in het weekend. Korte lijnen, heldere
-                afspraken en geen vakjargon.
-              </p>
-            </div>
+            {pillars.map((pillar) => (
+              <div
+                key={pillar.title}
+                className="rounded-3xl border border-slate-200 bg-white p-8"
+              >
+                <h3 className="text-xl font-bold text-slate-900">
+                  {pillar.title}
+                </h3>
+                <p className="mt-3 text-sm leading-7 text-slate-600">
+                  {pillar.text}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -223,12 +235,12 @@ export default function HomePage() {
               Praktische IT-ondersteuning met nuchtere, no-nonsense aanpak.
             </h2>
             <p className="mt-5 leading-8 text-slate-600">
-              Jouw IT ondersteunt zowel particulieren als ondernemers in
-              Overijssel, Gelderland en Noord-Brabant (en op afstand). Door
-              bewust te kiezen voor wat wij het beste doen — bestaande
-              websites beheren en laten groeien, scherpe onafhankelijke
-              analyses maken voor Microsoft 365 &amp; Azure, en snelle
-              computerhulp bieden — weet je altijd precies waar je aan toe bent.
+              Vanuit Almelo ondersteunt Jouw IT particulieren en ondernemers in
+              Twente, Overijssel, Gelderland en Noord-Brabant (en op afstand).
+              Door bewust te kiezen voor drie specialismen — bestaande websites
+              beheren en verbeteren, onafhankelijke analyses voor Microsoft 365
+              &amp; Azure en snelle computerhulp — weet je altijd precies waar
+              je aan toe bent.
             </p>
             <div className="mt-7 flex flex-wrap gap-4">
               <a
@@ -236,6 +248,12 @@ export default function HomePage() {
                 className="rounded-xl border border-slate-300 px-5 py-3 text-sm font-semibold text-slate-800 transition hover:border-blue-600 hover:text-blue-700"
               >
                 Lees onze IT-tips &amp; blog →
+              </a>
+              <a
+                href="/regio/overijssel"
+                className="rounded-xl border border-slate-300 px-5 py-3 text-sm font-semibold text-slate-800 transition hover:border-blue-600 hover:text-blue-700"
+              >
+                Werkgebied Twente &amp; Overijssel →
               </a>
             </div>
           </div>
@@ -252,9 +270,8 @@ export default function HomePage() {
             Sparren over jouw website, M365/Azure of computerhulp?
           </h2>
           <p className="mt-4 text-lg leading-8 text-slate-300">
-            Vul het formulier in met jouw vraag. Wij denken vrijblijvend met je
-            mee in Overijssel, Gelderland en Noord-Brabant — ook in de
-            avonduren en in het weekend.
+            Stuur je vraag door via het formulier. Wij denken vrijblijvend met
+            je mee — ook &apos;s avonds en in het weekend.
           </p>
 
           <div className="mt-10 rounded-3xl border border-white/10 bg-white/5 p-6 sm:p-8">
@@ -266,7 +283,8 @@ export default function HomePage() {
                   Werkgebied
                 </p>
                 <p className="mt-1 text-sm font-semibold text-white">
-                  Overijssel, Gelderland &amp; Noord-Brabant (en op afstand)
+                  Overijssel (Twente, Almelo &amp; Enschede), Gelderland &amp;
+                  Noord-Brabant
                 </p>
               </div>
               <div>
@@ -282,7 +300,7 @@ export default function HomePage() {
         </div>
       </section>
 
-    <Footer />
+      <Footer />
     </main>
   );
 }
